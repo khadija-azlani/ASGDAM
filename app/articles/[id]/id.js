@@ -14610,7 +14610,7 @@ Nations do not rise through the strength of their weapons alone, but through the
 الكاتب: يوسف محمد بناصر
 
 المصدر: العربي الجديد – قسم المدونات
-رابط المصدر: https://www.alaraby.co.uk/blogs
+رابط المصدر: https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82-%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84
   `,
 
   contentEn: `
@@ -14645,7 +14645,7 @@ We are living in an era in which our social and psychological bonds are being re
 Author: Youssef Mohamed Benasser
 
 Source: The New Arab – Blogs
-Source link: https://www.alaraby.co.uk/blogs
+Source link: https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82-%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84
   `,
 
   contentTzm: `
@@ -14665,7 +14665,7 @@ Source link: https://www.alaraby.co.uk/blogs
 
 ⴰⵎⴰⵔⴰ: ⵢⵓⵙⵙⴼ ⵎⵓⵃⵎⴷ ⴱⵏⴰⵚⵉⵔ
 ⴰⵎⵙⵙⴰⵏ: ⴰⵍⵄⴰⵔⴰⴱⵉ ⴰⵍⵊⴷⵉⴷ – ⵉⵎⵓⵙⵙⵓⵜⵏ
-ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs
+ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82-%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84
   `
 },
 
