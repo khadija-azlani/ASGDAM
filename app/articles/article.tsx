@@ -335,6 +335,17 @@ date: 'September 12, 2026',
   readTimeEn: '15 min read',
   date: 'October 17, 2026',
 },
+  {
+  id: '18',
+  titleAr: 'الصداقة في زمن التكنولوجيا والذكاء الاصطناعي',
+  titleEn: 'Friendship in the Age of Technology and Artificial Intelligence',
+  categoryAr: 'التكنولوجيا',
+  categoryEn: 'Technology',
+  categoryKey: 'technology',
+  readTimeAr: '١٠ دقائق قراءة',
+  readTimeEn: '10 min read',
+  date: 'November 30, 2026',
+},
 
   
 ];
