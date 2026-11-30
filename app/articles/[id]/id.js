@@ -14576,6 +14576,99 @@ Nations do not rise through the strength of their weapons alone, but through the
 
 **ⵉⵎⴷⵔⴰⵡⵏ ⴳ ⵓⵎⵙⴰⵡⴰⵍ:** Khadija Z.,Nouha Khlifi ,Aidoudi Saif Eddine, Filali Mohamed Amine Filali، Soufiyane Bounit، Marwa Bouazaoui، Tasnim Houmaine،  Marwan Ettahiri.
 `},
+{
+  id: '18',
+  date: 'November 30, 2026',
+  category: {
+    ar: 'التكنولوجيا',
+    tzm: 'ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ',
+    en: 'Technology'
+  },
+  title: {
+    ar: 'الصداقة في زمن التكنولوجيا والذكاء الاصطناعي',
+    tzm: 'ⵜⴰⵎⴷⵓⴽⴽⵍⴰ ⴳ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⴷ ⵜⵉⵎⵙⵙⵉⵏⵉⵢⵜ ⵜⴰⵎⵓⵔⴰⵏⵜ',
+    en: 'Friendship in the Age of Technology and Artificial Intelligence'
+  },
+
+  contentAr: `
+«نحتمل بعضنا البعض لأننا جميعاً مُدَّعون» (مقولة لإميل سيوران - الفيلسوف الروماني)، هذا الأخير الذي نحت في الأدب الإنساني مفاهيم ثقافية عن علاقتنا الاجتماعية والنفسية التي تربط بعضنا ببعض، وتجعلنا نجتمع بشكل إنساني تحت سقف نعوت وربما ارتباطات مختلفة، تشكل ذواتنا. وربما يحتل مفهوم الصداقة، على غير العادة، مكانة مهمة بين مختلف تلك المفاهيم الفلسفية والاجتماعية والتربوية الأخرى، والتي تؤسس لعلاقتنا الإنسانية لما له من أثر في بنيتنا النفسية والاجتماعية.
+
+ربما يتبادر إلى ذهن القارئ، وهو يطالع هذه المقالة، أن عتبتها مبنية على مفهوم «الصداقة»، وقد يتسرع هذا أو ذاك من باب المجازفة والاستشراف، ويربط هذا المتن برسالة لأبي حيان التوحيدي المعنونة بـ«الصداقة والصديق»، وهي رسالة لطيفة ومفيدة في بابها، كما لها مكانة طيبة ضمن الأدب العربي عموماً، إلا أننا في هذه المقالة نمر عليها مرور الكرام، بالإشارة والمعنى. ونترك للقارئ الكريم حرية اختيار الاشتباك الفكري مع تلك النصوص المتينة وقت ما شاء، ولكن لا بدَّ من التأكيد أننا جميعاً بحاجة إلى استعادة بعض من تلك الكلمات والمعاني والتفاصيل، لبناء صداقات ناجحة أو -على الأقل- للاطلاع على ما نفتقر إليه من تصورات أصيلة لمسمى «الصداقة».
+
+وتأتي مقولة سيوران لتأكيد موقف وجودي - براغماتي واضح من العلاقة بـ«الآخر»، ربما كان بدوره، باعتباره فيلسوفاً، يتصور أن احتمال وجود صداقات جديدة أو قديمة في حياتنا شيء تفرضه ظروف ما سرعان ما نتخلص منها بمجرد تغير تلك الظروف، وهو شيء مربك وعملي في الوقت نفسه.
+
+لقد أصبحت لفظة صديق بلا بعد فلسفي ولا اجتماعي ولا نفسي بعدما كثر توظيفها في المواقع الاجتماعية وتطبيقات الدردشة اليومية...، فلا نرى إلا إضافات لصداقات جديدة، حتى إن بعض هذه المواقع، مثلاً، لكثرة طلب صداقات جديدة، تُوقِفُ تفعيل تلك الخدمة مدة شهر كامل على أمل أن يراجع المستخدم بِرَوِيَّةٍ ذلك المفهوم أو حتى يتأكد من جدية طلبه على الأقل، فيؤجلون شغفه وفضوله للحصول على لائحة صداقات جديدة إلى وقت آخر، ولاحظت أن بعض «الأصدقاء» يكثرون من ذكر عدد صداقاتهم الجديدة بافتخار وكثير «مزايدة» ولو تعلق الأمر بصداقات موقعُها «العالم الافتراضي»، وهذا كله إفراغ لما نفهمه من مفهوم الصداقة من معنى وحقائق جليلة.
+
+فالتقنية بأبعادها السائلة اليوم؛ سلاح لا نقدر على محاكمتها أو تخفيف مخاطرها فهي كل حين تنزع نحو الاستقلال عنا، وإيجاد إرادة ذاتية لها لتفكر وتعمل من تلقاء نفسها بعد أن أمسى الإنسان ينحو نحو نحت عالم مواز لعالمه الواقعي، ونزع مساحة أكثر للتقنية والذكاء الاصطناعي من عالمه على حساب ذاته وحريته.
+
+ولا غرابة إن قلنا، لو عاش بيننا الأديب أبو حيان التوحيدي، وهو الذي قد يتمنى ربما أن يواكب كل هذه التحولات المعاصرة المذهلة، تأكيده دور الصديق الحقيقي والواقعي في رسالته، بالقول: «إن حديثه فيه حلاوة، كما أن فيه شفاءً للصدر، وتخفيفاً من البرحاء، وانجياباً للحرقة، واطراداً للغيظ، وبرداً للغليل، وتعليلاً للنفوس...» ، وقد يكون بعض الناس اليوم لا يملكون القدرة على تكوين وربط علاقات اجتماعية ناجحة وواقعية، إما بسبب التزامات العمل أو حالة نفسية أو موقعهم الاجتماعي أو المهني...، ما يجعلهم يهربون إلى العالم الافتراضي، للإحساس بأنه بديل لهم أولاً، وثانياً لمشاركة مشاعرهم مع «الأغيار» دون كثير تحرج، ليس فقط بالدردشة في غرف خاصة، ولكن بالإفصاح عنها على الجدار الشخصي للعموم، سواء باسم مستعار أو باسمهم الحقيقي، ثم انتظار «التعليق» و«المشاركة» (commenter ou partager)، وهذا تحول كبير آخر يصيب جانباً مهمّاً من تصوراتنا للعلاقات الاجتماعية والأخلاقية دون أن أنعتها بالسلب ولا بالإيجاب بل أقف منها موقفا حيادياً وربما «إيبوخياً».
+
+إن مواقع التواصل الاجتماعي اليوم تنحت لنا تصورات ومواقف ومشاعر، كما تساعدنا على التغيير بشكل سلس ومرن جداً، فتجعلنا ننتقل من حال إلى حال دون أن نعيا بذلك، ومشكلتنا أننا لا نعرف عمق هذا التغير والتحول إلا بعد أن نقطع مسافة كبيرة، دون أن نملك استراتيجية متكاملة تجعل علاقتنا تنسجم مع واقعنا والتحديات التقنية الجديدة، بمختلف جزئياتها، وهو ما يسمى بـ«التبيئة» بكل شروطها، فلا أحد اليوم يقدر على أن يغلق بابه أمام هذا السيل الجارف من المستحدثات و«البدع» التقنية والتي زاد من تعقيدها طفرة الذكاء الاصطناعي، فكأننا بصدد حلم مثالي يمنحنا اللذة ويمنع عنا التفكير، وشتان بين الحلم وبين فترة الاستيقاظ، ومثالاً على ذلك، نتحدث كثيراً عن الخصومات التي تقع بسبب نشر غسيل أحدهم أو أوراق الامتحان على جدار المواقع الاجتماعية أو امتلاك مسؤول صفحةً أو مشكل عائلي بين زوجين بسبب صفحة شخصية...، فنكتشف مشاكل وجرائم جديدة، وفوارق عميقة بين الأجيال المتعاقبة إلى درجة الدهشة، وقد نلاحظ فيما بعد أننا لسنا كما نتصور أنفسنا أو مجتمعنا، بل إننا مختلفون جداً أو منمطون جداً أو بـ«أقنعة لامتناهية»، فالتقنية بأبعادها السائلة اليوم؛ سلاح، لا نقدر على محاكمتها أو تخفيف مخاطرها، فهي كل حين تنزع نحو الاستقلال عنا، وإيجاد إرادة ذاتية لها لتفكر وتعمل من تلقاء نفسها بعد أن أمسى الإنسان ينحو نحو نحت عالم مواز لعالمه الواقعي، ونزع مساحة أكثر للتقنية والذكاء الاصطناعي من عالمه على حساب ذاته وحريته.
+
+هل نتحدث اليوم، عن آداب الصديق ورسالة أبي حيان التوحيدي فقط...؟ أم هل حديثنا سيكون عن التقنية والذكاء الاصطناعي وصداقتنا بـ«آلة» الحاسوب؟ إننا نتحدث أيضاً عن الأخير بطبيعة الحال بكل أشكاله وتصنيفاته وتأثيراته، خصوصاً إذا كان متصلاً بالشبكة العنكبوتية، ولا أظن أحداً ينزعه عنها، لأنه سيفقد أكبر فوائده ومقصد من مقاصده؛ ألا وهي الاتصال بالعالم، إن الحاسوب اليوم، وما جرى على منواله وشكله، يعد الصديق اللصيق والحقيقي للإنسان، لأنه يمنح المتعة ويجعل عالمنا منفصلاً عن كل العالم أو متصلاً بكل العوالم، إنه بالنسبة لنا سحر أعين وسفر لا ينتهي، قد كاد يشبه في قدراته ما في أحلام الفتاة «أليس» في بلاد العجائب، ومما يروى في روايات المراهقين عن قدرة بساط الريح الساحرة، فلم يعد الكتاب الورقي مجدياً أو «خير أنيس»، فقد أعدمت هذه الحكمة، وحل مكانها الزمن الافتراضي و«الميتافيرس» و«الأفاتار»، وليست لها الروعة نفسها كما الاستمتاع بـ«أنيس بشري»، فنحن أصبحنا في عصر إعادة تشكيل روابطنا الاجتماعية والنفسية. والسؤال الآن: هل سنتمكن من إبداع أمثلة وحكم مرتبطة بالواقع الجديد كأمثلتنا الثقافية القديمة: «الصديق قبل الطريق» و«خير جليس في الزمان كتاب»، تساعدنا على ترشيد علاقتنا بالوافد حديثاً وتقنينها؟ أم أننا يا ترى فقدنا الإرادة وسلبت قدرتنا، وأمسينا أسرى للآلة، وما تبثه لنا من أفكار، وما تتقاسمه معنا من مشاعر في عصر الذكاء الاصطناعي؟
+
+الكاتب: يوسف محمد بناصر
+
+المصدر: العربي الجديد – قسم المدونات
+رابط المصدر: https://www.alaraby.co.uk/blogs
+  `,
+
+  contentEn: `
+"We tolerate one another because we are all pretenders." This quote is attributed to Emil Cioran, the Romanian philosopher, who explored cultural ideas about the social and psychological relationships that connect us, bringing us together beneath different labels and bonds that shape our identities. Friendship, perhaps more than many other philosophical, social, and educational concepts, occupies an important place in our human relationships because of its impact on our psychological and social structures.
+
+Readers may assume that this article is primarily about friendship and might associate it with Abu Hayyan al-Tawhidi's essay, "Friendship and the Friend." This is a valuable text in Arabic literature, but we will only refer to it briefly. Readers are free to engage with such rich texts whenever they wish. Nevertheless, we all need to revisit some of their words, meanings, and details to build successful friendships—or at least to rediscover the authentic ideas we may have lost about friendship.
+
+Cioran's quote reflects a clear existential and pragmatic position toward the "other." Perhaps, as a philosopher, he viewed the presence of old or new friendships in our lives as something imposed by circumstances—relationships we may abandon as soon as those circumstances change. This idea is unsettling, yet practical.
+
+The word "friend" has gradually lost much of its philosophical, social, and psychological depth as it has become increasingly common across social media and everyday messaging applications. We see endless additions of new friends. Some platforms, overwhelmed by friendship requests, even suspend the service for a month, hoping users will reconsider the concept or at least reflect on the seriousness of their requests. Some people proudly announce the number of new friends they have made, often boasting about virtual relationships. This empties friendship of much of its meaning and profound significance.
+
+Today's technology, with its fluid and ever-changing dimensions, is a powerful force whose risks we cannot easily judge or reduce. It increasingly moves toward independence from us, developing the capacity to think and act on its own. Humans are creating a parallel world alongside their real one, giving technology and artificial intelligence an ever-greater share of their lives—sometimes at the expense of their own identity and freedom.
+
+Imagine if the writer Abu Hayyan al-Tawhidi were alive today and able to witness these remarkable transformations. He might reaffirm the value of genuine, real-life friendship, as he once described the friend whose conversation brings sweetness, heals the heart, eases pain, calms anger, and comforts the soul.
+
+Some people today struggle to build successful real-life social relationships because of work commitments, psychological circumstances, or their social and professional positions. This may lead them to retreat into the virtual world, seeing it as an alternative and a place where they can share their emotions with others without embarrassment. They do so not only through private conversations but also by publicly expressing their feelings on personal pages, using either real or anonymous identities, and waiting for comments and shares. This represents a major transformation in our understanding of social and ethical relationships. The writer does not necessarily judge this transformation as positive or negative, but instead adopts a neutral, perhaps phenomenological, perspective.
+
+Social media platforms are shaping our perceptions, attitudes, and emotions. They also facilitate change so smoothly that we move from one state to another without noticing. The problem is that we often realize the depth of these transformations only after we have travelled a long way, without having a comprehensive strategy to adapt our relationships to the realities and challenges of new technology. This process is referred to as adaptation or contextualization.
+
+No one can shut the door on the continuous wave of technological developments, especially with the growing complexity brought by artificial intelligence. It is as though we are living in an ideal dream that offers pleasure while discouraging thought. Yet there is a vast difference between dreaming and waking up.
+
+We often hear about disputes caused by exposing someone's private life on social media, sharing exam papers, public officials maintaining personal pages, or family conflicts between spouses over online activity. These platforms reveal new problems, new forms of wrongdoing, and striking differences between generations. Over time, we may discover that we are not who we thought we were, nor is our society what we imagined. We may be far more different, far more standardized, or surrounded by endless masks.
+
+Technology, in its fluid dimensions, has become a powerful force. It increasingly tends toward independence, developing the ability to think and act on its own. Humanity is building a parallel world and granting technology and artificial intelligence more space in its life, potentially at the expense of its own identity and freedom.
+
+Are we talking only about the ethics of friendship and Abu Hayyan al-Tawhidi's writings? Or are we also talking about technology, artificial intelligence, and our friendship with the computer? Of course, we are also discussing the latter in all its forms, classifications, and effects—particularly when connected to the internet, which is essential to its greatest purpose: connecting us to the world.
+
+Today, the computer and its technological counterparts have become close companions to humans. They offer entertainment and allow us either to disconnect from the world or to connect with countless other worlds. They are like a magical journey without an end, resembling Alice's adventures in Wonderland or the magical flying carpet found in stories. The printed book is no longer considered the only companion, as virtual worlds, the metaverse, and avatars have taken its place. Yet they cannot necessarily offer the same joy as a real human companion.
+
+We are living in an era in which our social and psychological bonds are being reshaped. Can we create new sayings and wisdom suited to this reality, just as we have traditional expressions such as "A friend before the road" and "The best companion is a book"? Can these new ideas help us regulate and guide our relationship with technology? Or have we lost our will and become prisoners of machines, their ideas, and the emotions they share with us in the age of artificial intelligence?
+
+Author: Youssef Mohamed Benasser
+
+Source: The New Arab – Blogs
+Source link: https://www.alaraby.co.uk/blogs
+  `,
+
+  contentTzm: `
+ⴰⵎⴷⴰⵏ ⴰⵎⴰⵔⴰ ⵉⵙⵙⴼⵔⵓ ⵙ ⵜⵎⵙⵙⵉⵏⵉⵢⵜ ⴷ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ. ⵉⵙⵙⴰⵡⵍ ⵅⴼ ⵜⴰⵎⴷⵓⴽⴽⵍⴰ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ ⵙ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ.
+
+ⵜⴰⵎⴷⵓⴽⴽⵍⴰ ⵜⵙⵙⵓⵙⵙⴰ ⵉⵙⵎ ⵏⵏⵙ ⴷ ⵓⵏⵣⵡⵉ ⵏⵏⵙ ⵎⴽⵍⵍⵉ ⵜⵓⵙⴰ ⵜⴳⴰ ⵖ ⵉⵙⵎⴰⵡⵏ ⵏ ⵉⵙⵙⵏⵓⵔⵏ ⵏ ⵓⵙⵙⴰⵏ ⴷ ⵓⵙⵙⴰⵏ ⵏ ⵜⵎⵙⵙⵉⵏⵉⵢⵜ. ⵉⵙⵙⴰⵡⵍ ⵓⵎⴰⵔⴰ ⵅⴼ ⵓⵎⵏⵏⵓⵔ ⴷ ⵓⵎⴰⵙⵙ ⵏ ⵓⵎⴰⴷⴰⵏ.
+
+ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⴷ ⵉⵙⵙⵏⵓⵔⵏ ⵏ ⵓⵙⵙⴰⵏ ⵙⵙⵏⴽⵔⴰⵏ ⵙ ⵓⵙⵙⴰⵏ ⵏ ⵓⵎⴰⴷⴰⵏ. ⵙⵙⴰⵡⵍⵏ ⴰⵎⴰⴷⴰⵏ ⵙ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ, ⵙ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵙⵙⴰⵏ ⴷ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ.
+
+ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏ ⵓⵙⵙⴰⵏ ⵙⵙⵏⴽⵔⴰⵏ ⵉⵙⵙⵏⵓⵔⵏ ⴷ ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏⵏⵖ. ⵉⵙⵙⴰⵡⵍ ⵓⵎⴰⵔⴰ ⵅⴼ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ, ⵉⵙⵙⵏⵓⵔⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ, ⴷ ⵅⴼ ⵓⵙⵙⴰⵏ ⵏ ⵓⵎⴰⴷⴰⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵎⴰⵙⵙ.
+
+ⵉⵙⵙⴰⵡⵍ ⵓⵎⴰⵔⴰ ⵅⴼ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⵎⴽⵍⵍⵉ ⵙⵙⵏⴽⵔⴰⵏ ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏ ⵓⵎⴰⴷⴰⵏ, ⵉⵙⵙⵏⵓⵔⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ. ⵉⵙⵙⴰⵡⵍ ⵅⴼ ⵓⵙⵙⴰⵏ ⵏ ⵓⵎⴰⴷⴰⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ, ⵎⴽⵍⵍⵉ ⵙⵙⵏⴽⵔⴰⵏ ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏⵏⵖ.
+
+ⵉⵙⵙⴰⵡⵍ ⵓⵎⴰⵔⴰ ⵅⴼ ⵓⵙⵙⴰⵏ ⵏ ⵓⵎⴰⴷⴰⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ. ⵉⵙⵙⴰⵡⵍ ⵅⴼ ⵓⵎⴰⴷⴰⵏ ⵎⴽⵍⵍⵉ ⵉⵙⵙⴰⵡⵍ ⵅⴼ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ, ⵉⵙⵙⵏⵓⵔⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ.
+
+ⵉⵙⵙⴰⵡⵍ ⵓⵎⴰⵔⴰ ⵅⴼ ⵜⴰⵎⴷⵓⴽⴽⵍⴰ ⴷ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ. ⵉⵙⵙⴰⵡⵍ ⵅⴼ ⵓⵎⴰⴷⴰⵏ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ, ⴷ ⵅⴼ ⵓⵙⵙⴰⵏ ⵏ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ.
+
+ⴰⵎⴰⵔⴰ: ⵢⵓⵙⵙⴼ ⵎⵓⵃⵎⴷ ⴱⵏⴰⵚⵉⵔ
+ⴰⵎⵙⵙⴰⵏ: ⴰⵍⵄⴰⵔⴰⴱⵉ ⴰⵍⵊⴷⵉⴷ – ⵉⵎⵓⵙⵙⵓⵜⵏ
+ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs
+  `
+},
+
 ];
 
 
