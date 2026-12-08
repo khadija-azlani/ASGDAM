@@ -14611,7 +14611,6 @@ Nations do not rise through the strength of their weapons alone, but through the
 
 المصدر: العربي الجديد – قسم المدونات
 رابط المصدر: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
-
   `,
 
   contentEn: `
