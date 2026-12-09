@@ -346,6 +346,19 @@ date: 'September 12, 2026',
   readTimeEn: '10 min read',
   date: 'November 30, 2026',
 },
+  
+  {
+  id: '19',
+  titleAr: 'مدننا بعيون شبابها: بين تحديات الواقع وطموحات التغيير',
+  titleEn:
+    'Our Cities Through the Eyes of Their Youth: Between Real Challenges and Hopes for Change',
+  categoryAr: 'رؤى الشباب',
+  categoryEn: 'Youth Perspectives',
+  categoryKey: 'youth_perspectives',
+  readTimeAr: '١٥ دقيقة قراءة',
+  readTimeEn: '5 min read',
+  date: 'December 6, 2026',
+},
 
   
 ];
