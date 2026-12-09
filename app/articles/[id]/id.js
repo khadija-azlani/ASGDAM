@@ -14610,7 +14610,7 @@ Nations do not rise through the strength of their weapons alone, but through the
 الكاتب: يوسف محمد بناصر
 
 المصدر: العربي الجديد – قسم المدونات
-رابط المصدر: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
+رابط المصدر: https://www.alaraby.co.uk/blogs/
   `,
 
   contentEn: `
@@ -14645,7 +14645,7 @@ We are living in an era in which our social and psychological bonds are being re
 Author: Youssef Mohamed Benasser
 
 Source: The New Arab – Blogs
-Source link: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
+Source link: https://www.alaraby.co.uk/blogs/
 
 `
   contentTzm: `
@@ -14665,10 +14665,659 @@ Source link: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-
 
 ⴰⵎⴰⵔⴰ: ⵢⵓⵙⵙⴼ ⵎⵓⵃⵎⴷ ⴱⵏⴰⵚⵉⵔ
 ⴰⵎⵙⵙⴰⵏ: ⴰⵍⵄⴰⵔⴰⴱⵉ ⴰⵍⵊⴷⵉⴷ – ⵉⵎⵓⵙⵙⵓⵜⵏ
-ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
+ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs/
 
   `
 },
+{
+  id: '19',
+  date: '2026-12-06',
+  category: {
+    ar: 'رؤى الشباب',
+    tzm: 'ⵉⵏⵥⴰⵕⵏ ⵏ ⵉⵎⵥⵥⵉⵢⵏ',
+    en: 'Youth Perspectives'
+  },
+  title: {
+    ar: 'مدننا بعيون شبابها: بين تحديات الواقع وطموحات التغيير',
+    tzm: 'ⵜⵉⵎⴷⵉⵏⵉⵏ ⵏⵏⵖ ⵙ ⵜⵉⵜⵜ ⵏ ⵉⵎⵥⵥⵉⵢⵏ: ⴳⵔ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⵉⵍⴰⵡⵜ ⴷ ⵉⵙⵔⴰⴳⵏ ⵏ ⵓⵙⵏⴼⵍ',
+    en: 'Our Cities Through the Eyes of Their Youth: Between Real Challenges and Hopes for Change'
+  },
+
+  contentAr: `
+# مدننا بعيون شبابها: بين تحديات الواقع وطموحات التغيير
+
+**ASGDAM | TOPIC MESSAGES**
+
+**تاريخ النقاش: الأحد 6 دجنبر 2026**
+
+مساء الخير سيداتي وسادتي، وأهلاً بكل من يؤمن بأن التغيير يبدأ بفكرة، وأن صوت الشباب يستحق أن يُسمع!
+
+في مساء يوم الأحد 6 دجنبر 2026، فتح مجتمع ASGDAM مساحة جديدة للنقاش من خلال مبادرة **Topic Messages**، تحت عنوان: **«مشاكل وتحديات المدن المغربية»**.
+
+لم يكن الهدف مجرد تعداد المشاكل التي تعاني منها مدننا، بل كان فتح حوار حقيقي بين شباب ينتمون إلى مناطق مختلفة، لكل واحد منهم تجربته الخاصة، ونظرته إلى مدينته، وتطلعاته لمستقبل أفضل.
+
+تنوعت المداخلات بين قضايا الماء والنظافة والنقل والتعليم والصحة، وصولاً إلى البطالة والحكامة المحلية والتفاوت بين المدن الكبرى والصغرى. والأجمل أن النقاش لم يتوقف عند طرح الإشكالات، بل انتقل المشاركون إلى اقتراح حلول ومناقشة المسؤوليات المشتركة بين المؤسسات والمواطنين.
+
+فكيف يرى الشباب المغربي مدينته؟ وما الذي يتمنون تغييره فيها؟
+
+## 1. مدن جميلة... ولكن هل الحياة فيها جميلة بالقدر نفسه؟
+
+قد تكون المدينة معروفة بجمالها السياحي أو بتاريخها العريق، لكن ذلك لا يعني بالضرورة أن سكانها يستفيدون من ظروف عيش مثالية.
+
+خلال النقاش، قدم أحد المشاركين صورة عن مدينة مراكش، التي رغم جاذبيتها ومكانتها السياحية، تواجه مجموعة من التحديات اليومية.
+
+كان الماء من أبرز المواضيع المطروحة؛ إذ تحدث المشارك عن الانقطاعات المتكررة، والمخاوف المرتبطة بجودته، وجفاف بعض المسطحات المائية، الأمر الذي جعل بعض الأسر تلجأ إلى شراء المياه المعبأة.
+
+كما طُرحت مشكلة الاكتظاظ المروري، وقلة وسائل النقل في بعض المناطق، وعدم انتظام الحافلات، إلى جانب صعوبات يجدها المواطنون مع سيارات الأجرة، خصوصاً عند التنقل نحو المناطق البعيدة.
+
+أما النظافة، فكانت من أكثر النقاط التي أثارت التفاعل. فقد أشار المشاركون إلى انتشار النفايات في الشوارع والأسواق والحدائق، بالإضافة إلى الحفر وتجمع مياه الأمطار في بعض الطرقات وضعف الإنارة في بعض الأحياء.
+
+ومن بين الملاحظات التي حظيت باهتمام خاص، التفاوت بين المناطق السياحية والأحياء الشعبية. فالمناطق التي تستقبل السياح تبدو في كثير من الأحيان أكثر عناية من حيث النظافة والإنارة والتجهيزات، بينما تظل بعض الأحياء التي يقيم فيها المواطنون في حاجة إلى الاهتمام نفسه.
+
+وهنا طُرح سؤال يستحق التفكير: هل ينبغي أن تكون جودة الفضاءات العمومية مرتبطة بعدد السياح الذين يزورون المنطقة، أم أنها حق لجميع السكان دون استثناء؟
+
+كما لم يغب الجانب الاقتصادي، إذ أشار المشاركون إلى ارتفاع تكاليف المعيشة والكراء، وما يسببه ذلك من صعوبات للشباب والطلبة والأسر ذات الدخل المحدود.
+
+## 2. المدن الصغيرة: طاقات موجودة وفرص لا تصل إلى الجميع
+
+إذا كانت المدن الكبرى تواجه مشاكل مرتبطة بالاكتظاظ والضغط على الخدمات، فإن المدن الصغيرة تواجه تحديات من نوع آخر، أبرزها محدودية فرص الشغل والاستثمار وضعف تنوع الأنشطة الاقتصادية.
+
+أحد المشاركين تحدث عن مدينة صغيرة تتوفر على مؤهلات تاريخية وسياحية مهمة، من بينها قصبة قديمة ومواقع شهدت أحداثاً تاريخية، لكنها لا تحظى بالاستغلال والاهتمام الكافيين.
+
+فبدلاً من أن تتحول هذه المؤهلات إلى مشاريع سياحية واقتصادية تخلق فرص العمل وتساهم في تنمية المنطقة، لا تزال إمكانيات عديدة غير مستثمرة بالشكل المطلوب.
+
+وتنعكس هذه الوضعية بشكل مباشر على الشباب، حيث يجد بعض الحاصلين على الشهادات والدبلومات أنفسهم مضطرين إلى مغادرة مدنهم نحو مراكز أكبر بحثاً عن العمل والاستقرار، بينما قد تدفع قلة الفرص آخرين إلى التفكير في الهجرة إلى الخارج، بما فيها الهجرة غير النظامية.
+
+كما تحدث مشاركون عن ضعف البنية التحتية، والحاجة إلى إصلاح الطرق الرابطة بين المدن، وتحسين الخدمات الإدارية، وتوفير فضاءات ثقافية ورياضية وترفيهية، إلى جانب تعزيز المساحات الخضراء ومواجهة آثار الجفاف.
+
+وفي بعض المناطق، تبرز أيضاً مشكلة محدودية المرافق الصحية وقلة الأطباء والأطر الطبية، وهو ما قد يجعل الحصول على الرعاية الصحية أمراً صعباً، خصوصاً في الحالات الاستعجالية.
+
+وتكررت كذلك ملاحظات حول تفاوت العناية بين المناطق داخل المدينة الواحدة؛ حيث يشعر بعض السكان بأن الأماكن التي تمر منها الوفود الرسمية أو التي تعرف حضوراً أكبر للمسؤولين تحظى بالتهيئة والاهتمام، في حين تظل أحياء أخرى مهمشة.
+
+إن المشكلة هنا لا تتعلق دائماً بغياب الإمكانيات، بل بكيفية توزيعها واستغلالها، وبمدى وصول ثمار التنمية إلى جميع السكان.
+
+## 3. من أكادير إلى المدن الأخرى: مشاكل تتجاوز حدود مدينة واحدة
+
+لم تقتصر المداخلات على مراكش والمدن الصغيرة، بل امتدت إلى أكادير ومدن ومناطق أخرى.
+
+فقد تحدث أحد المشاركين من أكادير عن مجموعة من الملاحظات المرتبطة بالحياة اليومية، من بينها انتشار الرعي داخل بعض الشوارع والأزقة، وهي ممارسات يرى أنها لا تتناسب مع طبيعة المجال الحضري.
+
+كما أشار إلى التلوث الذي تعرفه بعض الشواطئ، وانتشار النفايات في الشوارع والحدائق ومحطات الحافلات، إضافة إلى مظاهر تخريب الملك العام، مستحضراً مثال محطة حافلات أمل واي وما لاحظه من تدهور في بعض مرافقها.
+
+ومن القضايا التي أثارت الانتباه أيضاً سلوكيات بعض مستعملي الدراجات النارية الذين لا يحترمون قانون السير، سواء من خلال السير في الاتجاه الممنوع أو استعمال المسارات المخصصة لحافلات النقل، الأمر الذي يعرض سلامة مستعملي الطريق للخطر.
+
+كما تطرق المشارك إلى التحرش والمضايقات في الفضاءات العامة ووسائل النقل، مشدداً على ضرورة عدم التعامل مع هذه السلوكيات باعتبارها أمراً عادياً، وعلى أهمية احترام المستخدمين وضمان سلامة الركاب.
+
+ومن جهة أخرى، أشار مشاركون من مدن مختلفة إلى مشاكل مرتبطة بالماء، مؤكدين أن الانقطاعات ومخاوف جودة المياه ليست مسألة مرتبطة بمدينة واحدة، بل إنها تثير قلق سكان مناطق متعددة.
+
+هذه المداخلات أوضحت أن بعض التحديات تتكرر في مدن مختلفة، حتى وإن اختلفت أسبابها وحدتها من منطقة إلى أخرى.
+
+## 4. العدالة المجالية: لماذا لا تستفيد جميع المدن من فرص التنمية نفسها؟
+
+لعل هذه النقطة كانت من أبرز الأفكار التي طُرحت خلال النقاش، لأنها نقلت الحوار من مجرد الحديث عن مشاكل كل مدينة إلى التفكير في العلاقة بين المدن المغربية ككل.
+
+فقد أشارت إحدى المشاركات إلى أن التفاوت بين المدن الكبرى والصغرى لا يظهر فقط في البنية التحتية والمشاريع، بل قد يمتد حتى إلى الإحساس بالانتماء وتكافؤ الفرص.
+
+فعندما تُنظم تظاهرة وطنية كبرى أو يتم افتتاح مشروع مهم، قد يتركز الاهتمام في مدن معينة مثل الرباط والدار البيضاء وطنجة ومراكش وأكادير، بينما لا يشعر سكان مدن أخرى بالأثر نفسه.
+
+وأكدت المشاركة أن مطلبها ليس بناء ملعب أو مسرح أو منشأة ضخمة في كل مدينة، بل أن تكون التنمية حاضرة في مختلف مناطق البلاد، وأن يشعر المواطن بأن مدينته جزء من هذا التطور.
+
+وطرحت فكرة توزيع المشاريع وفق خصوصية كل منطقة ومؤهلاتها؛ فكل مدينة لديها تاريخها ومواردها وإمكانياتها التي يمكن تحويلها إلى نقطة قوة.
+
+لماذا لا تستفيد مدينة مثل وزان من مشاريع تتناسب مع مؤهلاتها؟ ولماذا لا تحظى خنيفرة وسطات وخريبكة وبني ملال والفقيه بن صالح وزاكورة وطانطان وغيرها من المدن باهتمام تنموي أكبر؟
+
+ليس المطلوب أن تصبح جميع المدن نسخاً متشابهة، بل أن تتميز كل واحدة منها بمشاريعها الخاصة، وأن تكون لها فرص حقيقية للنمو.
+
+فقد تساهم مشاريع السياحة الثقافية في إحياء المدن التاريخية، بينما يمكن لمناطق أخرى تطوير قطاعات الصناعة أو الفلاحة أو التكنولوجيا أو الابتكار.
+
+ومن شأن هذا التوجه أن يساهم في خلق فرص الشغل، وتقليل الهجرة الداخلية، وتشجيع السياحة على امتداد التراب الوطني بدل تركيزها في وجهات محدودة.
+
+كما أثارت المشاركة مسألة الصور النمطية والتمييز الذي قد يتعرض له بعض الأشخاص بسبب انتمائهم إلى مدينة صغيرة أو منطقة بعيدة عن المراكز الكبرى.
+
+فقد يشعر البعض أحياناً بأن مدينتهم تؤثر على نظرة الآخرين إليهم أو على فرص قبولهم داخل بعض المجموعات والأنشطة والمبادرات.
+
+وهنا يجب أن نتذكر أن الانتماء الجغرافي لا يحدد قيمة الإنسان ولا كفاءته، وأن الفرص والاحترام ينبغي أن يكونا متاحين للجميع، بعيداً عن الأحكام المسبقة.
+
+**فالمدينة التي ننتمي إليها ليست مقياساً لطموحاتنا ولا لقدراتنا.**
+
+## 5. التعليم والصحة: هل تتساوى الفرص فعلاً بين التلاميذ؟
+
+من بين المحاور التي حظيت بمداخلات مهمة، التعليم، خصوصاً في المدن الصغيرة والمناطق التي لا تتوفر على مؤسسات تعليمية متنوعة.
+
+فقد تحدث بعض المشاركين عن محدودية الشعب الدراسية المتاحة في عدد من الثانويات، حيث تتركز الاختيارات في تخصصات معروفة، بينما تبقى تخصصات أخرى، مثل الاقتصاد والتكنولوجيا، متوفرة في مؤسسات بعيدة عن مركز المدينة أو غير متاحة محلياً.
+
+وأوضح أحد المشاركين أن بعض التلاميذ يضطرون إلى التنقل لمسافات طويلة لمتابعة الشعبة التي يرغبون فيها، بينما قد يجد آخرون أنفسهم أمام اختيار تخصص لا يتوافق مع طموحاتهم بسبب غياب البدائل.
+
+وفي مناطق أخرى، لا تتوفر سوى مؤسسة ثانوية واحدة بشعب محدودة، الأمر الذي يجعل متابعة الدراسة في تخصص مختلف مرتبطة بالانتقال إلى مدينة أخرى والإقامة بالداخلية.
+
+وهذا يطرح تساؤلاً مهماً: هل ينبغي أن يضطر التلميذ إلى تغيير مكان إقامته أو تحمل أعباء إضافية فقط حتى يتمكن من دراسة التخصص الذي يرغب فيه؟
+
+كما أشار المشاركون إلى أهمية تحسين ظروف الداخليات، وتوفير التجهيزات والوسائل التعليمية الضرورية، وتطوير المؤسسات التعليمية بما يضمن جودة التعلم وتنوع الاختيارات.
+
+أما في مجال الصحة، فقد تطرق النقاش إلى نقص الأطباء والتجهيزات في بعض المناطق، وصعوبة الاستفادة من الخدمات الصحية في بعض الحالات، إضافة إلى الحاجة إلى تعزيز خدمات الصحة النفسية وتوفير مؤسسات متخصصة للرعاية والمتابعة.
+
+وقد عبّر أحد المشاركين عن قلقه من غياب حلول مؤسساتية كافية للتعامل مع بعض الحالات النفسية التي تحتاج إلى علاج ومواكبة متخصصة، خصوصاً عندما تؤثر بعض التصرفات الخطيرة على سلامة أصحابها أو سلامة المحيطين بهم.
+
+وتبقى الاستجابة لهذه الإشكالات مرتبطة بتوفير خدمات صحية متخصصة تحفظ كرامة المرضى، وتضمن العلاج والمتابعة، مع حماية سلامة المجتمع.
+
+كما أثار المشاركون مسألة هجرة الأطر الطبية والكفاءات، باعتبارها تحدياً يزيد من صعوبة توفير الخدمات في بعض المناطق.
+
+## 6. الحكامة المحلية: من المسؤول عن واقع المدن؟
+
+لا يمكن الحديث عن تنمية المدن دون التطرق إلى طريقة تدبير الشأن المحلي ومدى قيام المؤسسات والمسؤولين بواجباتهم.
+
+خلال النقاش، عبّر بعض المشاركين عن استيائهم من استمرار نفس الوجوه في المسؤوليات المحلية، رغم عدم ملاحظتهم تغييرات ملموسة في بعض المناطق.
+
+كما طُرحت تساؤلات حول دور الوعي الانتخابي، وتأثير العلاقات العائلية والمصالح الشخصية والوعود الانتخابية على اختيارات بعض الناخبين.
+
+ومن جهة أخرى، تحدث مشاركون عن مخاوف مرتبطة بضعف الشفافية والمحاسبة، وعن ممارسات يشتبه في ارتباطها بالرشوة أو سوء تدبير المال العام. وهي قضايا تستدعي مراقبة مؤسساتية جادة، وتطبيق القانون على أساس الأدلة والمساطر المعمول بها، دون تحويل الآراء أو الشكوك إلى اتهامات مثبتة.
+
+كما أشار أحد المشاركين إلى مشاكل الخدمات الإدارية، مثل التأخر في معالجة الملفات وضعف التواصل والتوجيه، وما ينتج عن ذلك من ضياع وقت المواطنين ومجهودهم.
+
+وفي هذا السياق، اقترحت إحدى المشاركات، انطلاقاً من اهتمامها بالبرمجة والذكاء الاصطناعي، إمكانية توظيف التكنولوجيا في تطوير آليات مراقبة أداء الإدارات العمومية.
+
+وتتمثل الفكرة في تطوير أنظمة رقمية قادرة على رصد بعض الاختلالات أو التجاوزات المحتملة، مثل استغلال المنصب أو الإخلال بالواجبات المهنية، وإرسال تنبيهات للجهات المختصة من أجل التحقق والتدخل.
+
+غير أن تطبيق مثل هذه الأنظمة يحتاج إلى إطار قانوني واضح، واحترام حماية المعطيات الشخصية والخصوصية، وإخضاع النتائج للمراجعة البشرية، حتى تكون التكنولوجيا وسيلة لتعزيز الشفافية والمحاسبة لا أداة للمراقبة العشوائية.
+
+## 7. الحلول: مسؤولية الدولة والمواطن معاً
+
+بعد مرحلة تشخيص المشاكل، انتقل المشاركون إلى مناقشة الحلول الممكنة، وبرزت فكرة أساسية: المسؤولية مشتركة، لكنها ليست متطابقة.
+
+فالدولة والمؤسسات العمومية تتحمل مسؤولية أساسية في توفير البنية التحتية، والاستثمار، والتعليم، والصحة، والنقل، والخدمات الأساسية، وضمان توزيع المشاريع بشكل عادل.
+
+أما المواطن، فيتحمل بدوره مسؤولية احترام القانون والمحافظة على الملك العام والمساهمة في نظافة محيطه.
+
+### ما الذي ينتظره الشباب من المسؤولين؟
+
+من بين المقترحات التي طُرحت:
+
+- تشجيع الاستثمار المحلي ودعم المشاريع والمقاولات التي تخلق فرص الشغل.
+- توزيع المشاريع التنموية على مختلف المدن والمناطق حسب احتياجاتها ومؤهلاتها.
+- توفير مؤسسات تعليمية بشعب متنوعة وتحسين ظروف الداخليات.
+- تعزيز القطاع الصحي بتوفير الأطباء والتجهيزات والمؤسسات المتخصصة.
+- إصلاح الطرق وتحسين النقل الحضري والإنارة العمومية وشبكات الصرف.
+- تطوير الفضاءات الثقافية والرياضية والترفيهية الموجهة للشباب.
+- تحسين جودة الخدمات الإدارية، وتسهيل التواصل مع المواطنين.
+- تعزيز الشفافية والمحاسبة ومراقبة تدبير المال العام.
+- استثمار المؤهلات التاريخية والسياحية للمدن الصغيرة وتحويلها إلى فرص اقتصادية.
+
+### وماذا عن دور المواطنين؟
+
+أكد المشاركون أن المطالبة بمدن نظيفة ومنظمة لا تنفصل عن سلوك السكان أنفسهم.
+
+فمن غير المقبول أن يرمي المواطن النفايات في الشارع ثم يحمّل عمال النظافة وحدهم مسؤولية تلوث المدينة.
+
+واقترح المشاركون تنظيم حملات توعوية وندوات محلية، وتوفير حاويات النفايات، واحترام المرافق العمومية، مع تطبيق الغرامات القانونية على المخالفات.
+
+كما شددوا على ضرورة احترام عمال النظافة وتقدير دورهم وتوفير ظروف عمل مناسبة لهم.
+
+ومن المقترحات أيضاً أن يبادر شباب كل منطقة إلى تنظيم أنشطة تطوعية ولقاءات تحسيسية ومبادرات محلية تساهم في تحسين أحيائهم.
+
+وفي المقابل، يرى بعض المشاركين أن المطالبة بالتغيير تحتاج كذلك إلى مشاركة مدنية منظمة، من خلال تقديم العرائض والشكايات، والحوار مع المؤسسات، والاحتجاج السلمي في إطار القانون عندما تقتضي الضرورة ذلك.
+
+فالتغيير لا يتحقق بمجرد طرح المشاكل، بل يحتاج إلى متابعة المطالب والمشاركة في إيجاد الحلول.
+
+## كلمة أخيرة: لكل مدينة حكاية تستحق أن تُروى
+
+سيداتي وسادتي، قد نختلف في تفاصيل المشاكل التي نعيشها، وقد تكون مدينة أكثر حظاً من أخرى في بعض المجالات، لكن هناك أمراً يجمعنا جميعاً: رغبتنا في العيش داخل مدن توفر لنا الكرامة والفرص والأمان.
+
+لقد أظهر هذا النقاش أن الشباب لا يطالبون بالضرورة بمدن مثالية، بل بمدن يتم الاستماع إلى سكانها، وتُحترم احتياجاتهم، وتُستثمر مؤهلاتها، ولا يُترك شبابها أمام خيار المغادرة بحثاً عن أبسط الفرص.
+
+فلا ينبغي أن تكون جودة التعليم مرتبطة بالمدينة التي وُلدنا فيها، ولا أن تكون الرعاية الصحية امتيازاً جغرافياً، ولا أن يظل الاستثمار محصوراً في عدد محدود من المناطق.
+
+كما أن الاهتمام بمدينة ما لا ينبغي أن يكون على حساب مدينة أخرى؛ فنجاح المغرب في التنمية لا يقاس بتقدم بعض مدنه فقط، بل بقدرته على منح مختلف مناطقه فرصة حقيقية للتطور.
+
+ومن هنا، نؤكد أن لكل مدينة تاريخاً وخصوصية وإمكانيات تستحق أن تُكتشف وتُستثمر. قد لا تحتاج كل المدن إلى المشاريع نفسها، لكنها جميعاً تستحق الاهتمام والفرص.
+
+**لأننا لا نريد مغرباً تتطور فيه بعض المدن بينما تنتظر أخرى دورها، بل مغرباً يجد فيه كل شاب، أينما كان، سبباً ليحلم بمستقبل أفضل في مدينته.**
+
+---
+
+### حول هذه المبادرة
+
+كان هذا النقاش جزءاً من مبادرة **ASGDAM – Topic Messages**، التي تهدف إلى منح الشباب مساحة للتعبير عن آرائهم، وتبادل تجاربهم، ومناقشة القضايا التي تمس مجتمعاتهم.
+
+هذا المقال ثمرة مساهمات وآراء المشاركين في النقاش، وقد جُمعت أفكارهم وصيغت في إطار تحريري جماعي، مع الحفاظ على اختلاف وجهات النظر واحترامها. ولا تمثل المداخلات بالضرورة موقفاً رسمياً موحداً للمشاركين أو للمبادرة.
+
+**مساهمات وإعداد جماعي:**
+
+FARAH BEN ABBOU  
+Ahmed Telemsani  
+Soufiyane Bounit  
+Nouha Khlifi  
+Wissal Ben El Kbir  
+Khadija Azlani  
+Saif Eddine Aidoudi
+
+**ASGDAM – Think. Discuss. Write.**
+
+*Young voices, real impact.*
+`,
+
+  contentEn: `
+# Our Cities Through the Eyes of Their Youth: Between Real Challenges and Hopes for Change
+
+**ASGDAM | TOPIC MESSAGES**
+
+**Discussion date: Sunday, December 6, 2026**
+
+Good evening, ladies and gentlemen, and welcome to everyone who believes that change begins with an idea and that the voices of young people deserve to be heard!
+
+On the evening of Sunday, December 6, 2026, the ASGDAM community opened a new space for discussion through its **Topic Messages** initiative, under the title: **“Problems and Challenges Facing Moroccan Cities.”**
+
+The goal was not simply to list the problems affecting our cities, but to create a genuine dialogue among young people from different regions, each bringing their own experiences, perspectives on their cities, and aspirations for a better future.
+
+Contributions covered a wide range of issues, including water, cleanliness, transportation, education, and healthcare, as well as unemployment, local governance, and inequalities between large and small cities. Most importantly, the discussion did not stop at identifying problems. Participants also moved towards proposing solutions and examining the shared responsibilities of institutions and citizens.
+
+So, how do young Moroccans see their cities? And what would they like to change?
+
+## 1. Beautiful Cities... But Is Life There Equally Beautiful?
+
+A city may be known for its tourist attractions or rich history, but that does not necessarily mean its residents enjoy ideal living conditions.
+
+During the discussion, one participant shared a perspective on Marrakech, a city that, despite its attractiveness and tourist importance, faces several everyday challenges.
+
+Water was among the main issues raised. The participant spoke about frequent interruptions in water supply, concerns about water quality, and the drying up of certain water bodies. These difficulties have led some families to rely on purchasing bottled water.
+
+Traffic congestion was also discussed, alongside the limited availability of public transportation in certain areas and irregular bus services. Participants also mentioned the difficulties residents face when using taxis, particularly when travelling to more distant neighbourhoods.
+
+Cleanliness was another issue that generated considerable discussion. Participants pointed to the accumulation of waste in streets, markets, and gardens, as well as potholes, rainwater collecting on certain roads, and insufficient street lighting in some neighbourhoods.
+
+One observation received particular attention: the difference in the level of care between tourist areas and working-class neighbourhoods. Areas that receive tourists often appear better maintained in terms of cleanliness, lighting, and facilities, while some residential neighbourhoods still lack the same level of attention.
+
+This raised an important question: Should the quality of public spaces depend on the number of tourists visiting an area, or should it be a right guaranteed equally to all residents?
+
+Economic concerns were also part of the discussion. Participants highlighted the rising cost of living and rent, and the difficulties these expenses create for young people, students, and families with limited incomes.
+
+## 2. Small Cities: Untapped Potential and Opportunities That Do Not Reach Everyone
+
+While large cities face challenges related to congestion and pressure on public services, smaller cities experience a different set of difficulties. These include limited employment and investment opportunities, as well as a lack of diversity in economic activities.
+
+One participant spoke about a small city with significant historical and tourism potential, including an old kasbah and sites associated with important historical events. However, these assets have not received sufficient attention or investment.
+
+Instead of being transformed into tourism and economic projects that create jobs and contribute to regional development, many of these opportunities remain underused.
+
+This situation directly affects young people. Some graduates and diploma holders find themselves forced to leave their hometowns and move to larger centres in search of employment and stability. Limited opportunities may also lead others to consider moving abroad, including through irregular migration.
+
+Participants also discussed inadequate infrastructure, the need to repair roads connecting cities, improve administrative services, and provide cultural, sports, and recreational spaces. They also highlighted the importance of expanding green areas and addressing the effects of drought.
+
+In some regions, limited healthcare facilities and shortages of doctors and medical professionals create additional difficulties, making access to healthcare particularly challenging in emergency situations.
+
+Participants also repeatedly mentioned inequalities in the distribution of attention and development within the same city. Some residents feel that areas visited by official delegations or frequently attended by public officials receive more maintenance and investment, while other neighbourhoods remain neglected.
+
+The problem, therefore, is not always the absence of resources, but rather how they are distributed and used, and whether the benefits of development reach all residents.
+
+## 3. From Agadir to Other Cities: Problems That Extend Beyond a Single City
+
+The contributions were not limited to Marrakech and smaller cities. They also included Agadir and other cities and regions.
+
+One participant from Agadir shared several observations about everyday life, including the presence of livestock grazing in certain streets and alleyways, a practice they believe is incompatible with the nature of urban spaces.
+
+The participant also mentioned pollution affecting certain beaches, waste accumulating in streets, gardens, and bus stations, as well as acts of vandalism targeting public property. They referred specifically to Amalway bus station and the deterioration they had observed in some of its facilities.
+
+Another issue that attracted attention was the behaviour of certain motorcycle users who fail to respect traffic regulations, whether by driving in the wrong direction or using lanes reserved for public transport buses. Such behaviour puts the safety of other road users at risk.
+
+The participant also addressed harassment and inappropriate behaviour in public spaces and on public transportation, emphasising that such conduct should never be treated as normal and that respecting passengers and ensuring their safety must remain a priority.
+
+Meanwhile, participants from different cities raised concerns about water-related problems, stressing that supply interruptions and questions about water quality are not limited to one city but affect residents in several regions.
+
+These contributions demonstrated that certain challenges recur across different cities, even when their causes and severity vary from one area to another.
+
+## 4. Spatial Justice: Why Do All Cities Not Benefit Equally from Development Opportunities?
+
+Perhaps one of the most significant ideas raised during the discussion was the question of spatial justice. It shifted the conversation from the problems of individual cities towards considering the relationship between Moroccan cities as a whole.
+
+One participant pointed out that inequalities between large and small cities are reflected not only in infrastructure and development projects, but also in people's sense of belonging and their access to equal opportunities.
+
+When major national events are organised or important projects are inaugurated, attention may be concentrated in certain cities, such as Rabat, Casablanca, Tangier, Marrakech, and Agadir, while residents of other cities may not experience the same impact.
+
+The participant emphasised that the demand is not to build a stadium, theatre, or large facility in every city. Rather, development should reach different parts of the country, and every citizen should feel that their city is part of this progress.
+
+The participant also proposed distributing development projects according to the characteristics and potential of each region. Every city has its own history, resources, and capabilities that can be transformed into strengths.
+
+Why should a city such as Ouezzane not benefit from projects suited to its potential? Why should Khénifra, Settat, Khouribga, Beni Mellal, Fquih Ben Salah, Zagora, Tan-Tan, and other cities not receive greater attention in development strategies?
+
+The objective should not be to turn all cities into identical copies of one another. Instead, each should develop projects that reflect its identity and provide genuine opportunities for growth.
+
+Cultural tourism projects could help revitalise historical cities, while other regions could develop industry, agriculture, technology, or innovation.
+
+Such an approach could contribute to job creation, reduce internal migration, and encourage tourism throughout the country rather than concentrating it in a limited number of destinations.
+
+The discussion also raised the issue of stereotypes and discrimination that some people may experience because they come from a small city or a region far from major urban centres.
+
+Some people may feel that their city of origin influences how others perceive them or affects their chances of being accepted into certain groups, activities, and initiatives.
+
+We must remember that geographical origin does not determine a person's value or abilities. Opportunities and respect should be available to everyone, regardless of where they come from.
+
+**The city we come from is not a measure of our ambitions or our abilities.**
+
+## 5. Education and Healthcare: Are Students Really Given Equal Opportunities?
+
+Education was another important topic during the discussion, particularly in smaller cities and regions where educational institutions do not offer a wide variety of study options.
+
+Some participants spoke about the limited range of academic streams available in certain secondary schools. While familiar specialisations are often offered, other fields, such as economics and technology, may only be available in institutions far from the city centre or may not be accessible locally.
+
+One participant explained that some students have to travel long distances to study the academic stream they want, while others may find themselves choosing a specialisation that does not match their ambitions simply because no alternatives are available.
+
+In other areas, there may be only one secondary school offering a limited number of academic streams. As a result, continuing education in a different specialisation may require students to move to another city and live in a boarding school.
+
+This raises an important question: Should students have to change their place of residence or take on additional financial and personal burdens simply to study the subject they want?
+
+Participants also highlighted the importance of improving boarding school conditions, providing essential educational equipment and resources, and developing schools in ways that guarantee better learning conditions and a wider range of choices.
+
+Regarding healthcare, the discussion addressed shortages of doctors and medical equipment in certain regions, difficulties accessing medical services, and the need to strengthen mental health services and provide specialised institutions for care and follow-up.
+
+One participant expressed concern about the lack of sufficient institutional solutions for certain mental health conditions that require specialised treatment and support, particularly when some behaviours may affect the safety of the individuals concerned or those around them.
+
+Addressing these challenges requires specialised healthcare services that preserve patients' dignity and ensure appropriate treatment and follow-up, while also protecting public safety.
+
+Participants also raised the issue of medical professionals and skilled workers leaving the country, describing it as a challenge that makes providing healthcare services in certain regions even more difficult.
+
+## 6. Local Governance: Who Is Responsible for the Current State of Our Cities?
+
+It is impossible to discuss urban development without addressing how local affairs are managed and whether institutions and public officials are fulfilling their responsibilities.
+
+During the discussion, some participants expressed frustration with the continued presence of the same individuals in local positions of responsibility, despite the lack of noticeable improvements in certain areas.
+
+Questions were also raised about electoral awareness and the influence of family relationships, personal interests, and electoral promises on voters' choices.
+
+Other participants expressed concerns about insufficient transparency and accountability, as well as practices suspected of being connected to bribery or the mismanagement of public funds. These issues require serious institutional oversight and the application of the law based on evidence and established procedures, without turning personal opinions or suspicions into unproven accusations.
+
+One participant also highlighted problems with administrative services, such as delays in processing applications, poor communication, and inadequate guidance, all of which can waste citizens' time and effort.
+
+In this context, one participant, drawing on her interest in programming and artificial intelligence, proposed using technology to develop mechanisms for monitoring the performance of public administrations.
+
+The idea involves developing digital systems capable of identifying potential irregularities or misconduct, such as abuse of office or failure to fulfil professional duties, and sending alerts to the relevant authorities so that they can investigate and take appropriate action.
+
+However, implementing such systems requires a clear legal framework, respect for personal data protection and privacy, and human review of the results. Technology should serve as a means of strengthening transparency and accountability, not as a tool for arbitrary surveillance.
+
+## 7. Solutions: A Shared Responsibility Between the State and Citizens
+
+After identifying the problems, participants moved on to discussing possible solutions. One central idea emerged: responsibility is shared, but it is not identical for everyone.
+
+The state and public institutions have a fundamental responsibility to provide infrastructure, investment, education, healthcare, transportation, and essential services, while ensuring a fair distribution of development projects.
+
+Citizens, in turn, have a responsibility to respect the law, protect public property, and contribute to keeping their surroundings clean.
+
+### What Do Young People Expect from Public Officials?
+
+Among the proposals raised were:
+
+- Encouraging local investment and supporting projects and businesses that create employment opportunities.
+- Distributing development projects across different cities and regions according to their needs and potential.
+- Providing educational institutions with a wider variety of academic streams and improving boarding school conditions.
+- Strengthening the healthcare sector by providing doctors, equipment, and specialised institutions.
+- Repairing roads and improving urban transportation, public lighting, and drainage systems.
+- Developing cultural, sports, and recreational spaces for young people.
+- Improving the quality of administrative services and facilitating communication with citizens.
+- Strengthening transparency and accountability and monitoring the management of public funds.
+- Investing in the historical and tourism potential of smaller cities and transforming it into economic opportunities.
+
+### What About the Role of Citizens?
+
+Participants stressed that demanding clean and organised cities must also be accompanied by responsible behaviour from residents themselves.
+
+It is unacceptable for someone to throw rubbish into the street and then place the entire responsibility for urban pollution on sanitation workers.
+
+Participants proposed organising awareness campaigns and local seminars, providing waste bins, respecting public facilities, and applying legal fines to those who violate regulations.
+
+They also emphasised the importance of respecting sanitation workers, recognising their contribution, and ensuring that they have appropriate working conditions.
+
+Another proposal was for young people in each area to take the initiative by organising volunteer activities, awareness meetings, and local projects that contribute to improving their neighbourhoods.
+
+At the same time, some participants argued that demanding change also requires organised civic participation through petitions, complaints, dialogue with institutions, and peaceful protests within the framework of the law whenever necessary.
+
+Change cannot be achieved simply by identifying problems. It requires following up on demands and participating in the search for solutions.
+
+## A Final Word: Every City Has a Story Worth Telling
+
+Ladies and gentlemen, we may disagree about the details of the problems we experience, and some cities may enjoy better conditions than others in certain areas. However, one thing brings us all together: the desire to live in cities that provide dignity, opportunities, and safety.
+
+This discussion has shown that young people are not necessarily demanding perfect cities. They want cities where residents are listened to, their needs are respected, local potential is invested in, and young people are not left with no choice but to leave in search of even the most basic opportunities.
+
+Access to quality education should not depend on the city in which someone was born. Healthcare should not be a geographical privilege, and investment should not remain concentrated in a limited number of regions.
+
+Likewise, attention given to one city should not come at the expense of another. Morocco's success in development should not be measured solely by the progress of some of its cities, but by its ability to offer every region a genuine opportunity to grow.
+
+Every city has its own history, identity, and potential, all of which deserve to be discovered and developed. Not every city needs the same projects, but every city deserves attention and opportunities.
+
+**We do not want a Morocco where some cities continue to develop while others are left waiting for their turn. We want a Morocco where every young person, wherever they live, has a reason to dream of a better future in their own city.**
+
+---
+
+### About This Initiative
+
+This discussion was part of **ASGDAM – Topic Messages**, an initiative that aims to provide young people with a space to express their opinions, exchange experiences, and discuss issues affecting their communities.
+
+This article is the result of the contributions and opinions shared by participants during the discussion. Their ideas were collected and developed through a collaborative editorial process, while preserving differences in perspectives and respecting individual opinions. The contributions do not necessarily represent a unified official position shared by all participants or by the initiative itself.
+
+**Contributions and Collaborative Preparation:**
+
+FARAH BEN ABBOU  
+Ahmed Telemsani  
+Soufiyane Bounit  
+Nouha Khlifi  
+Wissal Ben El Kbir  
+Khadija Azlani  
+Saif Eddine Aidoudi
+
+**ASGDAM – Think. Discuss. Write.**
+
+*Young voices, real impact.*
+`,
+
+  contentTzm: `
+# ⵜⵉⵎⴷⵉⵏⵉⵏ ⵏⵏⵖ ⵙ ⵜⵉⵜⵜ ⵏ ⵉⵎⵥⵥⵉⵢⵏ: ⴳⵔ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⵉⵍⴰⵡⵜ ⴷ ⵉⵙⵔⴰⴳⵏ ⵏ ⵓⵙⵏⴼⵍ
+
+**ASGDAM | TOPIC MESSAGES**
+
+**ⴰⵙⴰⴽⵓⴷ ⵏ ⵓⵏⵏⴰⵔ: ⴰⵙⵙ ⵏ ⵍⵃⴷ 6 ⴷⵓⵊⴰⵏⴱⵉⵔ 2026**
+
+ⴰⵏⵙⵓⴼ ⵢⴰⵏ ⵢⴰⵏ ⵙ ⵓⵎⵓⵔ ⵏⵏⵓⵏ! ⴰⵏⵙⵓⴼ ⴰⵡⴷ ⵉ ⵎⴰⵕⵕⴰ ⵡⵉⴷ ⵉⵎⵏⴰⵍⴰⵏ ⵎⴰⵙ ⴰⵙⵏⴼⵍ ⵉⴱⴷⵓ ⵙ ⵢⴰⵏ ⵓⴷⵔⵉⵙ, ⴷ ⵎⴰⵙ ⵉⵙⵍⵉ ⵏ ⵉⵎⵥⵥⵉⵢⵏ ⵉⵙⵜⴰⵃⵇ ⴰⴷ ⵉⵜⵜⵓⵙⵍⴰ!
+
+ⴳ ⵉⴹ ⵏ ⵍⵃⴷ 6 ⴷⵓⵊⴰⵏⴱⵉⵔ 2026، ⵉⵍⴷⵉ ⵓⵎⵓⵏ ⵏ ASGDAM ⴰⵙⵔⵓⵙ ⴰⵎⴰⵢⵏⵓ ⵏ ⵓⵏⵏⴰⵔ ⵙ ⵜⵡⵉⵍⴰ ⵏ ⵜⵏⴳⵎⵉⵜ **Topic Messages**، ⵙ ⵓⵣⵡⵍ: **«ⵉⵎⵓⴽⵔⵉⵙⵏ ⴷ ⵉⵎⵙⵙⵓⵜⵓⵔⵏ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵔⵔⵓⴽⴰⵏⵉⵏ»**.
+
+ⵉⵙⵡⵉ ⵓⵔ ⵉⴳⵉ ⴽⴰ ⴰⴷ ⵏⵙⴰⵡⵍ ⵖⴼ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏⵏⵖ، ⵎⴰⵛⴰ ⴰⴷ ⵏⵙⵙⵏⵓⵔⵣ ⴰⵏⵏⴰⵔ ⵏ ⵜⵉⴷⵜ ⴳⵔ ⵉⵎⵥⵥⵉⵢⵏ ⵏ ⵉⵙⵔⴰⴳⵏ ⵉⵎⴰⵢⵏⵓⵜⵏ، ⵢⴰⵏ ⴽⵓ ⵢⴰⵏ ⵙ ⵜⵉⵔⵎⵉⵜ ⵏⵏⵙ، ⵙ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏⵏⵙ ⵖⴼ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵙ، ⴷ ⵉⵙⵔⴰⴳⵏ ⵏⵏⵙ ⵉ ⵓⵙⴰⵜⵉ ⵉⵍⵍⴰⵏ ⴷⴷⴰⵡ ⵏ ⵓⵙⵏⴼⵍ.
+
+ⵙⴰⵡⵍⵏ ⵉⵎⵙⵙⴰⵡⴰⵍⵏ ⵖⴼ ⵡⴰⵎⴰⵏ، ⵜⴰⵣⴷⴰⵢⵜ، ⴰⵙⵏⵓⴱⵓ، ⴰⵙⵍⵎⴷ ⴷ ⵜⴰⴷⴰⵡⵙⴰ، ⴰⵔ ⴰⴷ ⵏⵏ ⵙ ⵓⵎⵙⵙⵓⵜⵓⵔ ⴷ ⵜⵙⵏⵜⴰⵢⵜ ⵜⴰⵎⵏⴰⴷⵜ ⴷ ⵓⵎⵢⴰⵣ ⴳⵔ ⵜⵙⵓⵔⴰⴼ ⴷ ⵉⵎⴷⴰⵏⵏ. ⵓⵔ ⵉⵃⴱⵉⵙ ⵓⵏⵏⴰⵔ ⴳ ⵓⵙⵙⵉⵙⴼⵍ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ، ⵎⴰⵛⴰ ⵙⵙⵓⵍⴽⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵖⵔ ⵓⵙⵓⵎⵔ ⵏ ⵜⵉⴼⵔⴰⵜⵉⵏ ⴷ ⵓⵙⵙⵓⵜⵍ ⵏ ⵜⵎⵙⵙⴰⵙⵜ ⴳⵔ ⵜⵙⵓⵔⴰⴼ ⴷ ⵉⵎⴷⴰⵏⵏ.
+
+ⵎⴰⵎⴽ ⴰⵣⵔⵔⴰⵢ ⵉ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵙ ⵉⵎⵥⵥⵉⵢ ⴰⵎⵔⵔⵓⴽⵉ? ⵎⴰ ⵉⵙⵙⵓⵔⴰⴳ ⴰⴷ ⵉⵙⵏⴼⵍ ⴳⵉⵙ?
+
+## 1. ⵜⵉⵎⴷⵉⵏⵉⵏ ⵉⵣⵉⵍⵏ... ⵎⴰⵛⴰ ⵉⵙ ⵜⴳⴰ ⵜⵓⴷⵔⵜ ⴳⵉⵙⵏ ⵜⵣⵉⵍ ⴰⵎⵎ ⵏⵏⵉ?
+
+ⵜⵉⵍⵍⴰ ⵜⵎⴷⵉⵏⵜ ⵉⵙⵙⵏⵏ ⵙ ⵜⵣⵣⵉⴳⵣⵜ ⵏⵏⵙ ⵜⴰⵙⵔⵙⵉⵏⵜ ⵏⵖ ⵙ ⵓⵎⵣⵔⵓⵢ ⵏⵏⵙ ⴰⵎⵇⵇⵔⴰⵏ، ⵎⴰⵛⴰ ⵓⵔ ⵉⵙⵙⵉⵔⴷ ⴰⵢⴰ ⵎⴰⵙ ⵉⵎⴷⴰⵏⵏ ⵏⵏⵙ ⵙⵙⴼⴰⵢⴷⵏ ⵙ ⵜⵓⴷⵔⵜ ⵉⵣⵉⵍⵏ ⴳ ⴽⵓⵍⵓ.
+
+ⴳ ⵓⵏⵏⴰⵔ، ⵉⵙⴽⵙⵉ ⵢⴰⵏ ⵓⵎⵙⴰⵡⴰⵍ ⵖⴼ ⵜⵎⴷⵉⵏⵜ ⵏ ⵎⵕⵕⴰⴽⵛ، ⵉⵍⵍⴰⵏ ⵖⴰⵙ ⵉⵣⵉⵍⵏ ⴷ ⵜⴰⵙⵔⵙⵉⵏⵜ ⵏⵏⵙ، ⵎⴰⵛⴰ ⵜⵎⵎⴰⵖ ⴷ ⵎⵏⵏⴰⵡ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⴽⵓⵍⵓ ⴰⵙⵙ.
+
+ⵉⴳⴰ ⵓⵎⴰⵏ ⵢⴰⵏ ⵙⴳ ⵉⵎⴰⵡⴰⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ. ⵉⵙⴰⵡⵍ ⵓⵎⵙⴰⵡⴰⵍ ⵖⴼ ⵓⵙⵙⵉⵃⴱⵙ ⴰⵎⵙⵓⵙⵓ ⵏ ⵓⵎⴰⵏ، ⴷ ⵉⵙⵎⵓⵔⵙ ⵖⴼ ⵓⵎⵓⵔ ⵏ ⵜⵖⴰⵔⵉⵏ ⵏⵏⵙ، ⴷ ⵓⵙⵙⵉⵃⵍⵍⴰ ⵏ ⴽⵔⴰ ⵏ ⵉⵙⵉⵎⵉⵔⵏ ⵏ ⵓⵎⴰⵏ. ⴰⵢⴰ ⵉⵙⵙⴽⵔ ⴽⵔⴰ ⵏ ⵉⵎⵙⵎⵓⵏⵏ ⴰⴷ ⵙⵖⵏ ⵉⵎⴰⵏ ⵏ ⵓⵙⵙⵓⵔⵙ.
+
+ⵙⴰⵡⵍⵏ ⴰⵡⴷ ⵖⴼ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵓⵙⵉⴽⴽⵍ، ⴷ ⵜⵓⴳⵜ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⵏⵓⴱⵓ ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ، ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵓⵔ ⵉⵙⵎⵓⵔⵙⵏ ⵏ ⵍⴱⵓⵙⴰⵜ، ⴰⵔ ⴰⴷ ⵏⵏ ⵙ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵉⵍⵍⴰⵏ ⴷ ⵜⴰⴽⵙⵉⵙⵉⵏ ⵏ ⵓⵏⵓⴱⵓ، ⴰⵍⵍⵉ ⵉⵙⵙⵓⵔⵙⵏ ⵖⵔ ⵉⵙⵔⴰⴳⵏ ⵉⴱⴰⵄⴷⵏ.
+
+ⵜⴰⵣⴷⴰⵢⵜ ⵜⵍⵍⴰ ⴷ ⵢⴰⵜ ⵙⴳ ⵜⵎⵙⴰⵡⴰⵍⵉⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ. ⵙⴽⵏⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⴰⵙⵙⵓⵎⵓ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⴳ ⵉⴱⵔⴷⴰⵏ، ⵉⵙⵓⵇⵏ ⴷ ⵉⴳⵔⴰⵏ، ⴷ ⵉⵙⵙⵓⵙⵙⵓ ⵏ ⵉⵎⴰⵏ ⵏ ⵡⵏⵏⵓⵔ ⴳ ⴽⵔⴰ ⵏ ⵉⵣⴷⵖⴰⵔ.
+
+ⵙⴳ ⵜⵎⵙⴰⵡⴰⵍⵉⵏ ⵉⵙⵙⵏⵏ ⴰⵡⴷ ⴰⵏⴱⵔⵉⵣ ⴳⵔ ⵉⵙⵔⴰⴳⵏ ⵉⵙⵔⵙⵉⵏ ⵉ ⵉⵎⵙⴰⵔⵏ ⴷ ⵉⵣⴷⵖⴰⵔ ⵏ ⵉⵎⴷⴰⵏⵏ. ⵉⵙⵙⴽⵔ ⵓⵎⵙⴰⵡⴰⵍ ⵎⴰⵙ ⵉⵣⴷⵖⴰⵔ ⵉⵙⵔⵙⵉⵏ ⵉ ⵉⵎⵙⴰⵔⵏ ⵙⵙⴼⴰⵢⴷⵏ ⵙ ⵓⵙⵙⵓⵙⵙⵓ، ⵜⴰⵏⴰⵔⴰ ⴷ ⵉⵎⵓⵔⵙⵏ، ⵎⴰⵛⴰ ⴽⵔⴰ ⵏ ⵉⵣⴷⵖⴰⵔ ⵏ ⵉⵎⴷⴰⵏⵏ ⵎⴰⵣⴰⵍ ⵙⵙⵓⵔⵙⵏ ⵖⵔ ⵓⵙⵙⵓⵙⵙⵓ ⴰⵎⵎ ⵏⵏⵉ.
+
+ⴰⵢⴰ ⵉⵙⵙⵓⵔⴰⴳ ⵢⴰⵏ ⵓⵙⵙⵇⵙⵉ ⵉⵙⵜⴰⵃⵇⵏ ⴰⴷ ⵏⵙⴽⵔ ⴰⵙ ⵏⵏⴰⵔ: ⵉⵙ ⵉⵍⴰⵇ ⴰⴷ ⵜⵉⵍⵉ ⵜⵖⴰⵔⵉⵏ ⵏ ⵉⵎⵓⵔⵙⵏ ⵏ ⵉⵎⴰⵏ ⴷⴷⵓ ⵏ ⵓⵎⴷⴰⵏ ⵉⵣⵣⵓⵔⵏ ⵜⴰⵎⴷⵉⵏⵜ، ⵏⵖ ⵜⴳⴰ ⵢⴰⵜ ⵜⵙⵙⵓⵔⵜ ⵉ ⵎⴰⵕⵕⴰ ⵉⵎⴷⴰⵏⵏ ⴱⵍⴰ ⴰⵙⵜⵉⵏ?
+
+ⵓⵔ ⵉⵜⵜⵓⵙⵙⵏⴼⵍ ⴰⵡⴷ ⵓⵎⵓⵔ ⵏ ⵜⴰⴷⵔⵉⵎⵜ. ⵙⴰⵡⵍⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵖⴼ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵓⵙⴰⵔⵓ ⵏ ⵜⵓⴷⵔⵜ ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵓⵙⵓⴼⴰ، ⴷ ⵎⴰⵢⴰⴷ ⵉⵙⵙⴽⴰⵔ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵉ ⵉⵎⵥⵥⵉⵢⵏ، ⵉⵎⵍⵎⴰⴷⵏ ⴷ ⵉⵎⵙⵎⵓⵏⵏ ⵙ ⵓⵙⴰⵔⵓ ⵉⴷⵔⵓⵙⵏ.
+
+## 2. ⵜⵉⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵥⵥⵉⵢⵉⵏ: ⵜⵉⵙⵎⵎⴰⵍ ⵉⵍⵍⴰⵏ ⴷ ⵉⵎⵓⵔⵙⵏ ⵓⵔ ⵉⵜⵜⴰⵡⴹⵏ ⵉ ⴽⵓⵍⵓ
+
+ⵎⴽ ⵜⵜⵎⵎⴰⵖⵏⵜ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵇⵇⵔⴰⵏⵉⵏ ⵙ ⵓⵙⵙⵓⵙⵙⵓ ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵜⵙⵓⵔⴰⴼ، ⵜⵎⵎⴰⵖⵏⵜ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵥⵥⵉⵢⵉⵏ ⵙ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏⵏⵉⴹⵏ. ⵙⴳ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴰⴷ، ⴰⴷ ⵏⴱⴷⵔ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⴷ ⵓⵙⵙⵏⴼⵍ ⵏ ⵜⵙⵏⵜⴰⵢⵉⵏ ⵜⵉⴷⵔⴰⵔⵉⵏ.
+
+ⵉⵙⴰⵡⵍ ⵢⴰⵏ ⵓⵎⵙⴰⵡⴰⵍ ⵖⴼ ⵜⵎⴷⵉⵏⵜ ⵜⴰⵎⵥⵥⵉⵢⵜ ⵉⵍⵍⴰⵏ ⴳⵉⵙ ⵉⵙⵎⵓⵔⵙⵏ ⵉⵎⵣⵔⴰⵢⵏ ⴷ ⵜⵙⵔⵙⵉⵏⵜ، ⴰⵎ ⵢⴰⵜ ⵜⵇⵚⴱⵜ ⵜⴰⵇⴱⵓⵔⵜ ⴷ ⵉⵙⵎⵉⴳⵍⵏ ⵉⵍⵍⴰⵏ ⴳⵉⵙⵏ ⵉⵎⵙⴰⵔⵏ ⵉⵎⵣⵔⴰⵢⵏ، ⵎⴰⵛⴰ ⵓⵔ ⵙⵙⴼⴰⵢⴷⵏ ⵙ ⵓⵙⵙⵓⵙⵙⵓ ⴰⵎⵎ ⵏⵏⵉ.
+
+ⵙⵉⵏ ⵉⵙⵎⵓⵔⵙⵏ ⴰⴷ ⴰⴷ ⵙⵙⴽⵔⵏ ⵉⵙⵏⵜⴰⵢⵏ ⵜⵉⵙⵔⵙⵉⵏⵉⵏ ⴷ ⵜⵙⵏⵜⴰⵢⵉⵏ ⵏ ⵜⵙⵔⵙⵉⵏⵜ ⵉⵙⵙⴽⴰⵔⵏ ⵉⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ، ⵎⴰⵛⴰ ⵎⴰⵣⴰⵍ ⵉⵍⵍⴰⵏ ⴽⵔⴰ ⵏ ⵉⵙⵎⵓⵔⵙⵏ ⵓⵔ ⵉⵜⵜⵓⵙⵙⵓⵔⵙⵏ ⴰⵎⵎ ⵏⵏⵉ.
+
+ⴰⵢⴰ ⵉⵜⵜⵓⵙⵙⵓⵔⵙ ⵖⴼ ⵉⵎⵥⵥⵉⵢⵏ. ⴽⵔⴰ ⵏ ⵉⵎⵙⵎⵓⵏⵏ ⵉⵍⵍⴰⵏ ⵙ ⵉⴷⵍⵉⵙⵏ ⴷ ⵉⴷⵉⴱⵍⵓⵎⴰⵜⵏ ⵓⵔ ⵙⵙⵓⵔⵙⵏ ⴰⴷ ⵊⵊⵓⵏ ⵜⵉⵎⴷⵉⵏⵉⵏ ⵏⵏⵙⵏ ⵖⵔ ⵜⵉⵎⴷⵉⵏⵉⵏ ⵉⵎⵇⵇⵔⴰⵏⵉⵏ ⴰⴷ ⴰⵔⵣⵏ ⵖⴼ ⵓⵙⵙⵓⵔⵙ ⴷ ⵓⵙⵙⵉⴷⵔ. ⴽⵔⴰ ⵏ ⵉⵎⵥⵥⵉⵢⵏ ⵣⵎⵔⵏ ⴰⴷ ⵙⵙⵎⵓⵏⵏ ⵖⴼ ⵜⵉⵣⵣⵔⴰ ⵏ ⵓⴱⵔⵔⴰⵃ، ⴷ ⵓⵍⴰ ⵖⴼ ⵓⴱⵔⵔⴰⵃ ⵓⵔ ⵉⵙⵎⵓⵔⵙⵏ.
+
+ⵙⴰⵡⵍⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⴰⵡⴷ ⵖⴼ ⵓⵎⴷⵔⵓⵙ ⵏ ⵜⵙⵓⵔⴰⴼ، ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵉⴱⵔⴷⴰⵏ ⵉⵜⵜⵓⵙⵙⵓⵔⵙⵏ ⴳⵔ ⵜⵎⴷⵉⵏⵉⵏ، ⴷ ⵓⵙⵏⴼⵍ ⵏ ⵜⵙⵓⵔⴰⴼ ⵏ ⵉⴷⵎⵉⵏⵉⵏ، ⴷ ⵓⵙⵙⴽⵔ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵜⴷⵍⵙⴰ، ⵉⵙⵔⵙⵉⵏ ⴷ ⵓⵙⵙⵓⵔⵙ، ⴷ ⵓⵙⵙⵉⵍⵉ ⵏ ⵉⴳⵔⴰⵏ ⵉⵣⴷⵉⴳⵏ ⴷ ⵓⵎⵙⵙⵓⵙⵙⵓ ⵖⴼ ⵓⵎⵓⵔ ⵏ ⵓⵏⴰⵥ.
+
+ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ، ⵉⵍⵍⴰ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵜⴷⴰⵡⵙⴰ ⴷ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵎⴷⴰⵡⴰⵏ ⴷ ⵉⵎⵙⵓⵙⵏ ⵏ ⵜⴷⴰⵡⵙⴰ، ⴰⵢⴰ ⵉⵙⵙⴽⴰⵔ ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⴷⴰⵡⵙⴰ ⴰⴷ ⵉⴳ ⴰⵎⵓⴽⵔⵉⵙ، ⵎⵇⵇⴰⵔ ⴳ ⵉⵎⵙⴰⵔⵏ ⵉⵎⵙⵙⵓⵙⵏ.
+
+ⵙⴽⵏⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⴰⵡⴷ ⵓⵏⴱⵔⵉⵣ ⴳⵔ ⵉⵙⵔⴰⴳⵏ ⴳ ⵜⵎⴷⵉⵏⵜ ⵢⴰⵜ. ⴽⵔⴰ ⵏ ⵉⵎⴷⴰⵏⵏ ⵙⵙⵓⵔⵙⵏ ⵎⴰⵙ ⵉⵙⵔⴰⴳⵏ ⵉⵜⵜⵓⵣⵔⵓⵏ ⵙⴳ ⵉⵎⵙⴰⵔⵏ ⵏⵖ ⵙⴳ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵙⵙⴼⴰⵢⴷⵏ ⵙ ⵜⴰⵏⴰⵔⴰ ⴷ ⵓⵙⵙⵓⵙⵙⵓ، ⵎⴰⵛⴰ ⴽⵔⴰ ⵏ ⵉⵣⴷⵖⴰⵔ ⵏⵏⵉⴹⵏ ⵙⵙⵓⵔⵙⵏ ⵖⵔ ⵓⵙⵙⵓⵙⵙⵓ.
+
+ⵓⵔ ⵜⵍⵍⵉ ⵜⵓⴳⴳⴰ ⴽⴰ ⴳ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵎⵙⵎⵓⵔⵙⵏ، ⵎⴰⵛⴰ ⴳ ⵎⴰⵎⴽ ⵉⵜⵜⵓⵣⵣⵓⵣⵏ ⴷ ⵉⵜⵜⵓⵙⵙⵎⵔⵙ ⵓⵎⵙⵎⵓⵔⵙ، ⴷ ⵎⴰⵎⴽ ⵉⵜⵜⴰⵡⴹⵏ ⵉⵎⵏⵏⵓⵔⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⵖⵔ ⵎⴰⵕⵕⴰ ⵉⵎⴷⴰⵏⵏ.
+
+## 3. ⵙⴳ ⴰⴳⴰⴷⵉⵔ ⵖⵔ ⵜⵎⴷⵉⵏⵉⵏ ⵏⵏⵉⴹⵏ: ⵉⵎⵓⴽⵔⵉⵙⵏ ⵉⵣⵣⵓⵔⵏ ⵜⴰⵎⴷⵉⵏⵜ ⵢⴰⵜ
+
+ⵓⵔ ⵃⵙⴱⵏⵜ ⵎⵏⵏⴰⵡ ⵏ ⵉⵙⵎⵙⵙⵓⵙⵏ ⵖⴼ ⵎⵕⵕⴰⴽⵛ ⴷ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵥⵥⵉⵢⵉⵏ، ⵎⴰⵛⴰ ⵙⵙⵓⵍⴽⵏ ⵖⵔ ⴰⴳⴰⴷⵉⵔ ⴷ ⵜⵎⴷⵉⵏⵉⵏ ⴷ ⵉⵙⵔⴰⴳⵏ ⵏⵏⵉⴹⵏ.
+
+ⵉⵙⴰⵡⵍ ⵢⴰⵏ ⵓⵎⵙⴰⵡⴰⵍ ⵙⴳ ⴰⴳⴰⴷⵉⵔ ⵖⴼ ⵎⵏⵏⴰⵡ ⵏ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵜⵓⴷⵔⵜ ⵏ ⴽⵓⵍⵓ ⴰⵙⵙ، ⴳⵉⵙⵏⵜ ⵜⴰⵎⵙⵙⵓⵙⵙⵓ ⵏ ⵉⵎⵓⵔⵙⵏ ⴳ ⴽⵔⴰ ⵏ ⵉⴱⵔⴷⴰⵏ ⴷ ⵉⵙⵓⵙⵏ، ⵎⴰⵢⴰⴷ ⵉⵙⵙⵓⵔⴰⴳ ⵎⴰⵙ ⵓⵔ ⵉⵍⵍⵉ ⵓⵎⵢⴰⵣ ⴳⵔ ⵓⵙⵙⵓⵔⵙ ⴰⵎⵙⵔⵙⵉ ⴷ ⵓⵙⵓⵔⵙ ⵏ ⵜⵎⴷⵉⵏⵜ.
+
+ⵙⴰⵡⵍ ⴰⵡⴷ ⵖⴼ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⴽⵔⴰ ⵏ ⵉⵙⵙⵓⵔⵙⵏ، ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⴳ ⵉⴱⵔⴷⴰⵏ، ⵉⴳⵔⴰⵏ ⴷ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵍⴱⵓⵙⴰⵜ، ⴷ ⵉⵙⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵎⴷⴰⵏ ⵏ ⵓⵎⵙⵙⵓⵙⵙⵓ ⵏ ⵓⵎⵓⵔ ⵏ ⵓⵎⴰⵏ ⴷ ⵉⵙⵙⵓⵙⵙⵓ ⵏ ⵓⵎⵙⵙⵓⵙⵙⵓ ⵏ ⵉⵎⵙⵙⵓⵙⵏ.
+
+ⵙⴳ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵉⵙⵙⵏⵏ ⴰⵡⴷ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⴽⵔⴰ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⴱⵔⵔⴰⵃ ⵓⵔ ⵉⵙⵙⵉⵔⴷⵏ ⵍⵇⴰⵏⵓⵏ ⵏ ⵓⵙⵉⴽⴽⵍ، ⴰⵎ ⵓⵙⵙⵓⵙⵙⵓ ⵙ ⵓⵎⴰⵏ ⵏ ⵓⵙⵙⵉⵙⵎ ⵏⵖ ⵓⵙⵙⵓⵙⵙⵓ ⴳ ⵉⵎⵙⵙⵓⵙⵏ ⵉⵜⵜⵓⵙⵙⵓⵔⵙⵏ ⵉ ⵍⴱⵓⵙⴰⵜ، ⵎⴰⵢⴰⴷ ⵉⵙⵙⴽⴰⵔ ⴰⵙⵓⵔⵙ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⴱⵔⵔⴰⵃ.
+
+ⵙⴰⵡⵍ ⵓⵎⵙⴰⵡⴰⵍ ⴰⵡⴷ ⵖⴼ ⵜⵓⵙⵙⵓⵔⵜ ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⴳ ⵉⵙⵎⵉⴳⵍⵏ ⵉⵎⵏⵏⵓⵔⵏ ⴷ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⵏⵓⴱⵓ، ⵉⵙⵙⵓⵔⴰⴳ ⵎⴰⵙ ⵓⵔ ⵉⵍⵍⵉ ⴰⴷ ⵏⵙⵙⵏⵓⵔⵣ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴰⴷ ⴰⵎ ⵓⵎⵓⵔ ⵉⵙⵎⵓⵔⵙⵏ، ⴷ ⵎⴰⵙ ⵉⵍⵍⴰ ⴰⴷ ⵏⵙⵙⴽⵔ ⴰⵙⵙⵓⵔⵙ ⵏ ⵉⵎⵙⵎⵓⵏⵏ ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵉⵎⴷⴰⵏⵏ.
+
+ⵙⴳ ⵓⵎⵓⵔ ⵏⵏⵉⴹⵏ، ⵙⴰⵡⵍⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵙⴳ ⵜⵎⴷⵉⵏⵉⵏ ⵢⴰⵜ ⵖⴼ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵓⵎⴰⵏ، ⵙⵙⵓⵔⴰⴳⵏ ⵎⴰⵙ ⵓⵙⵙⵉⵃⴱⵙ ⵏ ⵓⵎⴰⵏ ⴷ ⵉⵙⵙⵓⵔⵙⵏ ⵖⴼ ⵜⵖⴰⵔⵉⵏ ⵏⵏⵙ ⵓⵔ ⵉⵍⵍⵉ ⴽⴰ ⴳ ⵜⵎⴷⵉⵏⵜ ⵢⴰⵜ، ⵎⴰⵛⴰ ⵉⵙⵙⵓⵔⴰⴳ ⵉⵎⴷⴰⵏⵏ ⵏ ⵎⵏⵏⴰⵡ ⵏ ⵉⵙⵔⴰⴳⵏ.
+
+ⵙⴽⵏⵏ ⴰⵢⴰ ⵎⴰⵙ ⴽⵔⴰ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵜⵜⵓⵙⵙⴽⴰⵔⵏ ⴳ ⵜⵎⴷⵉⵏⵉⵏ ⵉⵎⴰⵢⵏⵓⵜⵏ، ⵎⴰⵛⴰ ⵎⴰⵎⴽ ⵜⵜⵓⵙⵙⴽⴰⵔⵏ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏⵏⵙⵏ ⵉⵎⵎⵓⵔⵙ ⵙⴳ ⵢⴰⵏ ⵓⵙⵔⴰⴳ ⵖⵔ ⵓⵏⵏⵉⴹⵏ.
+
+## 4. ⵜⴰⵏⴱⵔⵉⵣⵜ ⵜⴰⵎⵏⴰⴷⵜ: ⵎⴰⵢⵎⵉ ⵓⵔ ⵙⵙⴼⴰⵢⴷⵏⵜ ⵎⴰⵕⵕⴰ ⵜⵎⴷⵉⵏⵉⵏ ⵙ ⵉⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⴰⵎⵎ ⵏⵏⵉ?
+
+ⵜⴳⴰ ⵜⵏⴱⵔⵉⵣⵜ ⵜⴰⵎⵏⴰⴷⵜ ⵢⴰⵜ ⵙⴳ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ ⵉⵜⵜⵓⵙⵙⴽⴰⵔⵏ ⴳ ⵓⵏⵏⴰⵔ، ⵎⴰⵢⴰⴷ ⵉⵙⵙⵏⴼⵍ ⴰⵙⵓⵔⵙ ⵏ ⵓⵏⵏⴰⵔ ⵙⴳ ⵓⵙⴰⵡⵍ ⵖⴼ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⵎⴷⵉⵏⵜ ⵢⴰⵜ ⵖⵔ ⵓⵙⴰⵡⵍ ⵖⴼ ⵜⵎⵙⴰⵡⴰⵍⵜ ⴳⵔ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵔⵔⵓⴽⴰⵏⵉⵏ.
+
+ⵜⵙⵙⵓⵔⴰⴳ ⵢⴰⵜ ⵜⵎⵙⴰⵡⴰⵍⵜ ⵎⴰⵙ ⴰⵏⴱⵔⵉⵣ ⴳⵔ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵇⵇⵔⴰⵏⵉⵏ ⴷ ⵜⵉⵎⵥⵥⵉⵢⵉⵏ ⵓⵔ ⵉⵙⵙⵏⴼⵍ ⴽⴰ ⵉⵎⵓⵔⵙⵏ ⴷ ⵉⵙⵎⵓⵔⵙⵏ، ⵎⴰⵛⴰ ⵉⵙⵙⵏⴼⵍ ⴰⵡⴷ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵓⵎⵢⴰⵣ ⴷ ⵓⵙⵙⴼⴰⵢⴷ ⵏ ⵉⵎⵓⵔⵙⵏ.
+
+ⵎⴽ ⵜⵜⵓⵙⴽⴰⵔ ⵢⴰⵜ ⵜⵎⵙⴰⵔⵜ ⵜⴰⵎⵏⴰⴷⵜ ⵜⴰⵎⵇⵇⵔⴰⵏⵜ ⵏⵖ ⵉⵜⵜⵓⵍⴷⴰ ⵢⴰⵏ ⵓⵙⵎⵓⵔⵙ ⴰⵎⵇⵇⵔⴰⵏ، ⵣⵎⵔⵏ ⵉⵎⵙⵙⵓⵙⵏ ⴰⴷ ⵉⵍⵉⵏ ⴳ ⵜⵎⴷⵉⵏⵉⵏ ⵢⴰⵜ ⴰⵎ ⵔⵔⴱⴰⵟ، ⴷⴷⴰⵔ ⵍⴱⵉⴹⴰ، ⵟⴰⵏⵊⴰ، ⵎⵕⵕⴰⴽⵛ ⴷ ⴰⴳⴰⴷⵉⵔ، ⵎⴰⵛⴰ ⵉⵎⴷⴰⵏⵏ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵏⵏⵉⴹⵏ ⵓⵔ ⵙⵙⴼⴰⵢⴷⵏ ⵙ ⵓⵙⵙⵓⵔⵙ ⴰⵎⵎ ⵏⵏⵉ.
+
+ⵜⵙⵙⵓⵔⴰⴳ ⵜⵎⵙⴰⵡⴰⵍⵜ ⵎⴰⵙ ⵓⵔ ⵜⵍⵍⵉ ⵜⵙⵙⵓⵔⵜ ⴰⴷ ⵏⵙⵙⴽⵔ ⴰⵙⵙⵓⵔⵙ ⵏ ⵓⵎⵙⵎⵓⵔⵙ ⵏⵖ ⴰⵙⵙⵓⵔⵙ ⵏ ⵓⵎⵙⵎⵓⵔⵙ ⴰⵎⵇⵇⵔⴰⵏ ⴳ ⴽⵓⵍⵓ ⵜⵎⴷⵉⵏⵜ، ⵎⴰⵛⴰ ⴰⴷ ⵜⵉⵍⵉ ⵜⵙⵏⴼⵍⵜ ⴳ ⵎⴰⵕⵕⴰ ⵉⵙⵔⴰⴳⵏ ⵏ ⵜⵎⵓⵔⵜ، ⴷ ⴰⴷ ⵉⵙⵙⴼⴰⵢⴷ ⵓⵎⴷⴰⵏ ⵎⴰⵙ ⵜⴳⴰ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵙ ⵢⴰⵜ ⵙⴳ ⵜⵏⵙⵙⴰⵢⵉⵏ ⵏ ⵓⵙⵏⴼⵍ.
+
+ⵜⵙⵙⵓⵔⴰⴳ ⴰⵡⴷ ⵢⴰⵜ ⵜⵉⵏⴳⴰⵎⵜ ⵏ ⵓⵙⵎⵓⵔⵙ ⵏ ⵉⵙⵏⵜⴰⵢⵏ ⵙ ⵜⵙⵔⵙⵉⵏⵜ ⵏ ⴽⵓⵍⵓ ⴰⵙⵔⴰⴳ ⴷ ⵉⵎⵓⵔⵙⵏ ⵏⵏⵙ. ⴽⵓ ⵜⵎⴷⵉⵏⵜ ⵜⵍⵍⴰ ⵙ ⵓⵎⵣⵔⵓⵢ ⵏⵏⵙ، ⵉⵙⵎⵓⵔⵙⵏ ⵏⵏⵙ ⴷ ⵜⵎⵙⴰⵡⴰⵍⵉⵏ ⵏⵏⵙ، ⵉⵣⵎⵔⵏ ⴰⴷ ⵜⵙⵙⵏⴼⵍ ⵖⵔ ⵉⵎⵓⵔⵙⵏ.
+
+ⵎⴰⵢⵎⵉ ⵓⵔ ⵜⵙⵙⴼⴰⵢⴷ ⵜⵎⴷⵉⵏⵜ ⴰⵎ ⵡⵣⵣⴰⵏ ⵙ ⵉⵙⵏⵜⴰⵢⵏ ⵉⵙⵙⵎⵓⵔⵙⵏ ⵉ ⵉⵎⵓⵔⵙⵏ ⵏⵏⵙ? ⵎⴰⵢⵎⵉ ⵓⵔ ⵜⵜⵓⵙⵙⴼⴰⵢⴷⵏ ⴽⵔⴰ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⴰⵎ ⵅⵏⵉⴼⵔⴰ، ⵙⵟⴰⵜ، ⵅⵓⵔⵉⴱⴳⴰ، ⴱⵏⵉ ⵎⵍⵍⴰⵍ، ⵍⴼⵇⵉⵀ ⴱⵏ ⵚⴰⵍⵃ، ⵣⴰⴳⵓⵔⴰ، ⵟⴰⵏⵟⴰⵏ ⴷ ⵜⵎⴷⵉⵏⵉⵏ ⵏⵏⵉⴹⵏ ⵙ ⵓⵙⵙⵓⵔⵙ ⴰⵎⵏⴰⴷ ⵉⵎⵇⵇⵔⴰⵏ?
+
+ⵓⵔ ⵉⵍⵍⵉ ⵉⵙⵡⵉ ⴰⴷ ⵜⵉⵍⵉⵏⵜ ⵎⴰⵕⵕⴰ ⵜⵎⴷⵉⵏⵉⵏ ⴰⵎⵎ ⵏⵏⵉ، ⵎⴰⵛⴰ ⴰⴷ ⵜⵙⵙⵓⵔⵙ ⴽⵓ ⵢⴰⵜ ⵙ ⵉⵙⵏⵜⴰⵢⵏ ⵏⵏⵙ ⴷ ⴰⴷ ⵜⵙⵙⴼⴰⵢⴷ ⵙ ⵉⵎⵓⵔⵙⵏ ⵉⵍⵍⴰⵏ ⵏⵏⵙ.
+
+ⵣⵎⵔⵏ ⵉⵙⵏⵜⴰⵢⵏ ⵏ ⵜⵙⵔⵙⵉⵏⵜ ⵜⴰⴷⵍⵙⴰⵏⵜ ⴰⴷ ⵙⵙⵏⴼⵍⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵇⴱⵓⵔⵉⵏ، ⵎⴰⵛⴰ ⵜⵉⵎⴷⵉⵏⵉⵏ ⵏⵏⵉⴹⵏ ⵣⵎⵔⵏ ⴰⴷ ⵙⵙⵏⴼⵍⵏ ⵉⵎⵓⵔⵙⵏ ⵏ ⵜⵙⵏⴰⵡⵜ، ⵜⵉⴼⵍⴰⵃⵜ، ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⵏⵖ ⵜⵉⵏⵓⴼⴰ.
+
+ⴰⵙⵏⵜⴰⵢ ⴰⴷ ⵉⵣⵎⵔ ⴰⴷ ⵉⵙⵙⵓⵔⵙ ⵉⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ، ⴰⴷ ⵉⵙⵙⵓⵙⵙⵓ ⵓⴱⵔⵔⴰⵃ ⵏ ⵉⵎⴷⴰⵏⵏ ⴳⵔ ⵜⵎⴷⵉⵏⵉⵏ، ⴷ ⴰⴷ ⵉⵙⵙⵓⵔⵙ ⵜⴰⵙⵔⵙⵉⵏⵜ ⵖⴼ ⵎⴰⵕⵕⴰ ⵉⵙⵔⴰⴳⵏ ⵏ ⵜⵎⵓⵔⵜ ⵓⵔ ⴽⴰ ⴳ ⵜⵙⵙⵓⵔⵙⵉⵏ ⵢⴰⵜ.
+
+ⵙⴰⵡⵍ ⵓⵏⵏⴰⵔ ⴰⵡⴷ ⵖⴼ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⵎⵙⴰⵡⴰⵍ ⴷ ⵓⵎⵢⴰⵣ ⵉⵍⵍⴰⵏ ⵖⴼ ⵉⵎⴷⴰⵏⵏ ⵙ ⵓⵎⵣⵔⵓⵢ ⵏ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵙⵏ، ⵉⵎⵎⵓⵔⵙ ⴰⵢⴰ ⴷ ⵓⵙⵙⵓⵙⵙⵓ ⵏ ⵉⵎⵙⵎⵓⵏⵏ ⵉⵎⵥⵥⵉⵢⵏ.
+
+ⵣⵎⵔⵏ ⴽⵔⴰ ⵏ ⵉⵎⴷⴰⵏⵏ ⴰⴷ ⵙⵙⵓⵔⴰⴳⵏ ⵎⴰⵙ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵙⵏ ⵜⵙⵙⵏⴼⵍ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵉⵎⴷⴰⵏⵏ ⵖⴼⵙⵏ ⵏⵖ ⵜⵙⵙⵏⴼⵍ ⵉⵎⵓⵔⵙⵏ ⵏⵏⵙⵏ ⴳ ⵓⵙⵙⴼⴰⵢⴷ ⵏ ⵉⵙⵏⵜⴰⵢⵏ ⴷ ⵉⵎⵙⵙⵓⵙⵏ.
+
+ⵉⵍⴰⵇ ⴰⴷ ⵏⵙⵎⴽⵜⵉ ⵎⴰⵙ ⵓⵎⵣⵔⵓⵢ ⵏ ⵜⵎⴷⵉⵏⵜ ⵓⵔ ⵉⵙⵙⵉⵔⴷ ⵓⵍⴰ ⵜⴰⵏⴰⵔⴰ ⵏ ⵓⵎⴷⴰⵏ ⵏⵖ ⵜⵉⵙⵙⵓⵔⵜ ⵏⵏⵙ. ⵉⵍⴰⵇ ⴰⴷ ⵜⵉⵍⵉⵏⵜ ⵉⵎⵓⵔⵙⵏ ⴷ ⵜⴰⵏⴰⵔⴰ ⵉ ⴽⵓⵍⵓ، ⴱⵍⴰ ⴰⵎⵙⵙⵓⵙⵙⵓ ⴷ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⵎⵣⵔⵓⵢ.
+
+**ⵜⴰⵎⴷⵉⵏⵜ ⵏⵏⵖ ⵓⵔ ⵜⴳⵉ ⵜⴰⵏⴰⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ ⵏⵏⵖ ⵏⵖ ⵜⵉⵙⵙⵓⵔⵉⵏ ⵏⵏⵖ.**
+
+## 5. ⴰⵙⵍⵎⴷ ⴷ ⵜⴰⴷⴰⵡⵙⴰ: ⵉⵙ ⵙⵙⴼⴰⵢⴷⵏ ⵉⵎⵍⵎⴰⴷⵏ ⵙ ⵉⵎⵓⵔⵙⵏ ⵉⵎⵎⵓⵔⵙⵏ?
+
+ⵉⴳⴰ ⵓⵙⵍⵎⴷ ⵢⴰⵏ ⵙⴳ ⵉⵎⴰⵡⴰⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ ⵉⵜⵜⵓⵙⵙⴽⴰⵔⵏ ⴳ ⵓⵏⵏⴰⵔ، ⵎⵇⵇⴰⵔ ⴳ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵥⵥⵉⵢⵉⵏ ⴷ ⵉⵙⵔⴰⴳⵏ ⵓⵔ ⵍⵍⵉⵏ ⴳⵉⵙⵏ ⵜⵓⴳⵜ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵓⵙⵍⵎⴷ.
+
+ⵙⴰⵡⵍⵏ ⴽⵔⴰ ⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵖⴼ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵓⵙⵍⵎⴷ ⵉⵍⵍⴰⵏ ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵓⵍⴰⵏ ⵏ ⵓⵙⵍⵎⴷ ⴰⵎⴰⵏⵓ. ⵙⵙⵓⵔⵙⵏ ⵉⵎⵍⵎⴰⴷⵏ ⴳ ⵎⵏⵏⴰⵡ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵉⵙⵙⵏⵏ، ⵎⴰⵛⴰ ⴽⵔⴰ ⵏ ⵜⵙⵎⵉⴳⵍⵉⵏ ⵏⵏⵉⴹⵏ، ⴰⵎ ⵜⴰⵙⵏⴰⵡⵜ ⴷ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ، ⵣⵎⵔⵏⵜ ⴰⴷ ⵜⵉⵍⵉⵏⵜ ⴳ ⵉⵙⵓⵍⴰⵏ ⵉⴱⴰⵄⴷⵏ ⵙⴳ ⵓⵎⵣⵉⵣⵉ ⵏ ⵜⵎⴷⵉⵏⵜ ⵏⵖ ⵓⵔ ⵜⵉⵍⵉⵏⵜ ⴳⵉⵙ.
+
+ⵉⵙⵙⴽⵔ ⵢⴰⵏ ⵓⵎⵙⴰⵡⴰⵍ ⵎⴰⵙ ⴽⵔⴰ ⵏ ⵉⵎⵍⵎⴰⴷⵏ ⵉⵙⵙⵓⵔⵙⵏ ⴰⴷ ⵙⵙⵓⵔⵙⵏ ⵉⴱⵔⴷⴰⵏ ⵉⴱⴰⵄⴷⵏ ⴰⴷ ⵙⵙⵎⴷⵏ ⵜⴰⵙⵙⵏⵜ ⵏⵏⵙⵏ ⴳ ⵜⵙⵎⵉⴳⵍⵜ ⵉⵙⵙⵓⵔⴰⴳⵏ. ⵉⵍⵍⴰⵏ ⴽⵔⴰ ⵏ ⵉⵎⵍⵎⴰⴷⵏ ⵏⵏⵉⴹⵏ ⵉⵣⵎⵔⵏ ⴰⴷ ⵙⵙⵓⵔⵙⵏ ⵜⴰⵙⵎⵉⴳⵍⵜ ⵓⵔ ⵉⵙⵙⵓⵔⴰⴳⵏ ⵉ ⵉⵙⵔⴰⴳⵏ ⵏⵏⵙⵏ، ⵙ ⵓⵎⵓⵔ ⵏ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵙⵎⵉⴳⵍⵏ.
+
+ⴳ ⵉⵙⵔⴰⴳⵏ ⵏⵏⵉⴹⵏ، ⵉⵍⵍⴰ ⴽⴰ ⵢⴰⵏ ⵓⵙⵓⵍ ⵏ ⵓⵙⵍⵎⴷ ⴰⵎⴰⵏⵓ ⵙ ⵉⵙⵎⵉⴳⵍⵏ ⵉⴷⵔⵓⵙⵏ، ⵎⴰⵢⴰⴷ ⵉⵙⵙⵓⵔⴰⴳ ⵉⵎⵍⵎⴰⴷⵏ ⴰⴷ ⵣⵣⵉⵔⵏ ⵖⵔ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵉⴹⵏ ⴷ ⴰⴷ ⵙⵙⵓⵔⵙⵏ ⴳⵉⵙ ⵉⵎⵙⵎⵓⵏⵏ ⵏⵏⵙⵏ.
+
+ⴰⵢⴰ ⵉⵙⵙⵓⵔⴰⴳ ⵢⴰⵏ ⵓⵙⵙⵇⵙⵉ ⵉⵎⵇⵇⵔⴰⵏ: ⵉⵙ ⵉⵍⴰⵇ ⴰⴷ ⵉⵙⵏⴼⵍ ⵓⵎⵍⵎⴰⴷ ⴰⵎⵣⴷⵖ ⵏⵏⵙ ⵏⵖ ⴰⴷ ⵉⵙⵙⵓⵔⵙ ⵉⵎⵓⵔⵙⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ ⵎⴰⵛⴰ ⴰⴷ ⵉⵙⵙⴽⵔ ⵜⴰⵙⵙⵏⵜ ⵏⵏⵙ ⴳ ⵜⵙⵎⵉⴳⵍⵜ ⵉⵙⵙⵓⵔⴰⴳ?
+
+ⵙⴰⵡⵍⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⴰⵡⴷ ⵖⴼ ⵓⵙⵙⵏⴼⵍ ⵏ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵉⴷⴰⵔⴰⵏ، ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵎⵓⵔⵙⵏ ⴷ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⵙⵍⵎⴷ، ⴷ ⵓⵙⵏⴼⵍ ⵏ ⵉⵙⵓⵍⴰⵏ ⵏ ⵓⵙⵍⵎⴷ ⵙ ⵓⵎⵓⵔ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵙⵍⵎⴷ ⴷ ⵜⵓⴳⵜ ⵏ ⵉⵙⵜⵉⵢⵏ.
+
+ⵖⴼ ⵓⵎⵓⵔ ⵏ ⵜⴷⴰⵡⵙⴰ، ⵙⴰⵡⵍ ⵓⵏⵏⴰⵔ ⵖⴼ ⵓⵎⴷⵔⵓⵙ ⵏ ⵉⵎⴷⴰⵡⴰⵏ ⴷ ⵉⵙⵎⵓⵔⵙⵏ ⵏ ⵜⴷⴰⵡⵙⴰ ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ، ⴷ ⵓⵎⵓⵔ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵜⴷⴰⵡⵙⴰ ⵜⴰⵎⵏⴰⴷⵜ.
+
+ⵉⵙⴰⵡⵍ ⵢⴰⵏ ⵓⵎⵙⴰⵡⴰⵍ ⵖⴼ ⵓⵎⴷⵔⵓⵙ ⵏ ⵜⵙⵓⵔⴰⴼ ⵉⵎⵙⵎⵓⵏⵏ ⵉ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⴷⴰⵡⵙⴰ ⵏ ⵓⵎⵙⵎⵓⵏ، ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵉⵙⵙⵓⵔⴰⴳⵏ ⵉ ⵓⵙⵙⵉⴷⵔ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵙⵙⵉⴷⵔ.
+
+ⵉⵍⴰⵇ ⴰⴷ ⵜⵉⵍⵉⵏⵜ ⵜⵙⵓⵔⴰⴼ ⵏ ⵜⴷⴰⵡⵙⴰ ⵜⵉⵙⵙⵓⵔⵙⵉⵏ، ⴰⴷ ⵙⵙⵓⵔⵙⵏⵜ ⵉⵎⴷⴰⵏⵏ ⵙ ⵓⵙⵙⵉⴷⵔ، ⴷ ⴰⴷ ⵙⵙⵓⵔⵙⵏⵜ ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⴷⴰⵡⵙⴰ ⵙ ⵓⵙⵙⵓⵔⵙ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵏⵏ.
+
+ⵙⴰⵡⵍⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⴰⵡⴷ ⵖⴼ ⵓⴱⵔⵔⴰⵃ ⵏ ⵉⵎⵙⵓⵙⵏ ⵏ ⵜⴷⴰⵡⵙⴰ ⴷ ⵉⵎⵙⵙⵓⵙⵏ ⵉⵎⵙⵙⵓⵙⵏ، ⵙⵙⵓⵔⴰⴳⵏ ⵎⴰⵙ ⴰⵢⴰ ⵉⵙⵙⵓⵔⵙ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⴷⴰⵡⵙⴰ ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ.
+
+## 6. ⵜⴰⴷⴱⵉⵔⵜ ⵜⴰⵎⵏⴰⴷⵜ: ⵎⴰⵏ ⵉⵙⵙⵓⵔⵙⵏ ⵖⴼ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵜⵎⴷⵉⵏⵉⵏ?
+
+ⵓⵔ ⵏⵣⵎⵉⵔ ⴰⴷ ⵏⵙⴰⵡⵍ ⵖⴼ ⵓⵙⵙⵓⵔⵙ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⴱⵍⴰ ⴰⴷ ⵏⵙⴰⵡⵍ ⵖⴼ ⵎⴰⵎⴽ ⵜⵜⵓⴷⴱⵉⵔⵏⵜ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵜⵎⴷⵉⵏⵜ ⴷ ⵎⴰⵙ ⵉⵙⵙⵓⵔⵙⵏ ⵉⵎⵙⵎⵓⵔⵙⵏ ⵏ ⵜⵙⵓⵔⴰⴼ ⵙ ⵜⵎⵙⵙⴰⵙⵜ ⵏⵏⵙⵏ.
+
+ⴳ ⵓⵏⵏⴰⵔ، ⵙⵙⵓⵔⴰⴳⵏ ⴽⵔⴰ ⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵓⵎⵓⵔ ⵏⵏⵙⵏ ⵖⴼ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵏⵏ ⵉⵎⵙⵙⵓⵙⵏ ⴳ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵜⵙⵓⵔⴰⴼ ⵜⴰⵎⵏⴰⴷⵜ، ⵎⵇⵇⴰⵔ ⵓⵔ ⵙⵙⵓⵔⵙⵏ ⵙ ⵉⵙⵏⴼⵍ ⵉⵙⵙⵓⵔⴰⴳⵏ ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ.
+
+ⵙⴰⵡⵍⵏ ⴰⵡⴷ ⵖⴼ ⵜⵙⵙⵏⵜ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵏⵏ، ⴷ ⵓⵎⵓⵔ ⵏ ⵜⵎⵙⵙⴰⵙⵜ ⵏ ⵜⵙⵎⵎⴰⵍ ⵜⴰⴼⴰⵎⵉⵍⵉⵜ، ⵜⵉⵙⵙⵓⵔⵉⵏ ⵉⵎⵙⵙⵓⵙⵏ ⴷ ⵉⵙⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⴳ ⵉⵎⵙⵎⵓⵏⵏ.
+
+ⵙⴰⵡⵍⵏ ⴽⵔⴰ ⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵖⴼ ⵓⵎⵓⵔ ⵏ ⵜⵙⵙⵓⵔⵜ ⴷ ⵓⵙⵙⵉⴷⵔ، ⴷ ⵉⵎⵙⴰⵔⵏ ⵉⵜⵜⵓⵙⵙⵓⵔⵙⵏ ⵙ ⵓⵎⴷⵔⵓⵙ ⵏ ⵜⵎⵙⵙⴰⵙⵜ ⵏ ⵉⵎⴷⴰⵏⵏ ⵏ ⵓⵎⵓⵔ ⵏ ⵜⴰⴷⵔⵉⵎⵜ ⵜⴰⵎⵏⴰⴷⵜ. ⴰⵢⴰ ⵉⵙⵜⴰⵃⵇ ⵜⴰⵎⵙⵙⴰⵙⵜ ⵜⴰⵎⵏⴰⴷⵜ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵍⵇⴰⵏⵓⵏ ⵙ ⵓⵎⴰⵏ ⵏ ⵉⵙⵙⵓⵔⵙⵏ، ⴱⵍⴰ ⴰⴷ ⵏⵙⵙⵏⴼⵍ ⵉⵏⵏⴰⵔⵏ ⵏ ⵉⵎⴷⴰⵏⵏ ⵏⵖ ⵉⵙⵙⵓⵔⵙⵏ ⵏⵏⵙⵏ ⵖⵔ ⵉⵜⵜⵓⵙⵙⵓⵔⵙⵏ.
+
+ⵙⴰⵡⵍ ⵢⴰⵏ ⵓⵎⵙⴰⵡⴰⵍ ⴰⵡⴷ ⵖⴼ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⵙⵓⵔⴰⴼ ⵏ ⵉⴷⴰⵔⴰⵏ، ⴰⵎ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⴼⵉⵍⵏ، ⴷ ⵓⵎⴷⵔⵓⵙ ⵏ ⵓⵎⵢⴰⵣ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵏⵏ، ⵎⴰⵢⴰⴷ ⵉⵙⵙⴽⴰⵔ ⵉⵎⵓⵔⵙⵏ ⴷ ⵉⵎⵙⵎⵓⵏⵏ.
+
+ⴳ ⵓⵎⵓⵔ ⴰⴷ، ⵜⵙⵙⵓⵔⴰⴳ ⵢⴰⵜ ⵜⵎⵙⴰⵡⴰⵍⵜ، ⵙⴳ ⵓⵎⵓⵔ ⵏⵏⵙ ⵏ ⵓⵙⵙⵏⴼⵍ ⴷ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⵏ ⵓⵎⴰⵏⵉ، ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⵉ ⵓⵙⵙⵏⴼⵍ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⴷⴰⵔⴰⵏ ⵉⵎⵏⴰⴷⵏ.
+
+ⵜⴳⴰ ⵜⵉⵏⴳⴰⵎⵜ ⴰⴷ ⴰⴷ ⵜⵜⵓⵙⵙⴽⵔⵏⵜ ⵜⵉⵙⵓⵔⴰⴼ ⵜⵉⵙⵔⵙⵉⵏⵉⵏ ⵉⵣⵎⵔⵏ ⴰⴷ ⵙⵙⵓⵔⵙⵏⵜ ⴽⵔⴰ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏⵖ ⵉⵎⵙⵙⵓⵙⵏ ⵉⵙⵙⵓⵔⴰⴳⵏ، ⴰⵎ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵎⵏⵣⴰⵢ ⵏ ⵓⵎⵓⵔ ⵏⵖ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵎⵙⵙⵓⵙⵙⵓ ⵏ ⵜⵎⵙⵙⴰⵙⵜ ⵏ ⵓⵎⵙⵎⵓⵔⵙ، ⴷ ⴰⴷ ⵙⵙⵉⵡⴹⵏⵜ ⵉⵎⵙⵙⵓⵙⵏ ⵖⵔ ⵜⵙⵓⵔⴰⴼ ⵉⵎⵙⵙⵓⵙⵏ ⴰⴷ ⵙⵙⴽⵔⵏ ⵜⴰⵙⵙⵓⵔⵜ ⴷ ⵓⵙⵙⵉⴷⵔ.
+
+ⵎⴰⵛⴰ ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⵙⵓⵔⴰⴼ ⴰⴷ ⵉⵙⵜⴰⵃⵇ ⴰⵙⵙⵓⵔⵙ ⵏ ⵍⵇⴰⵏⵓⵏ، ⴷ ⵓⵃⴹⵓ ⵏ ⵜⵎⴷⴰⵏⵉⵏ ⵏ ⵉⵎⴷⴰⵏⵏ، ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵙⵙⵉⴷⵔ ⵏ ⵉⵙⵙⵓⵔⵙⵏ ⵙ ⵓⵎⴷⴰⵏ. ⵉⵍⴰⵇ ⴰⴷ ⵜⵉⵍⵉ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⵢⴰⵜ ⵜⴰⵙⵙⵓⵔⵜ ⵉ ⵓⵙⵙⵉⴷⵔ ⴷ ⵓⵙⵙⵓⵔⵙ، ⵓⵔ ⴰⴷ ⵜⵉⵍⵉ ⴰⵎⵙⵙⵓⵙⵙⵓ ⵓⵔ ⵉⵙⵙⵓⵔⵙⵏ.
+
+## 7. ⵜⵉⴼⵔⴰⵜⵉⵏ: ⵜⴰⵎⵙⵙⴰⵙⵜ ⴳⵔ ⵜⵎⵓⵔⵜ ⴷ ⵉⵎⴷⴰⵏⵏ
+
+ⴷⴼⴼⵉⵔ ⵏ ⵓⵙⵙⵉⵙⴼⵍ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ، ⵙⵙⵓⵍⴽⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵖⵔ ⵓⵙⴰⵡⵍ ⵖⴼ ⵜⵉⴼⵔⴰⵜⵉⵏ ⵉⵣⵎⵔⵏ ⴰⴷ ⵙⵙⵓⵔⵙⵏⵜ ⵉⵎⵓⴽⵔⵉⵙⵏ. ⵜⴱⴷⴰ ⵢⴰⵜ ⵜⵉⵏⴳⴰⵎⵜ ⵜⴰⵎⵇⵇⵔⴰⵏⵜ: ⵜⴰⵎⵙⵙⴰⵙⵜ ⵜⴳⴰ ⵜⴰⵎⵓⵏⵜ، ⵎⴰⵛⴰ ⵓⵔ ⵜⴳⵉ ⴰⵎⵎ ⵏⵏⵉ ⵉ ⴽⵓⵍⵓ.
+
+ⵜⵍⵍⴰ ⵜⵎⵙⵙⴰⵙⵜ ⵏ ⵜⵎⵓⵔⵜ ⴷ ⵜⵙⵓⵔⴰⴼ ⵜⵉⵎⵏⴰⴷⵉⵏ ⴳ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⵓⵔⵙⵏ، ⵜⴰⵙⵏⴰⵡⵜ، ⵜⴰⴷⴰⵡⵙⴰ، ⴰⵏⵓⴱⵓ، ⵉⵎⵓⵔⵙⵏ ⵉⵙⵙⵓⵔⴰⴳⵏ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵏⵜⴰⵢⵏ ⵙ ⵓⵎⵏⴰⴷ.
+
+ⵉⵎⴷⴰⵏⵏ ⵙⵙⵓⵔⵙⵏ ⴰⵡⴷ ⵜⴰⵎⵙⵙⴰⵙⵜ ⵏⵏⵙⵏ ⴳ ⵓⵙⵙⵉⴷⵔ ⵏ ⵍⵇⴰⵏⵓⵏ، ⵓⵃⴹⵓ ⵏ ⵉⵙⵎⵓⵔⵙⵏ ⵏ ⵉⵎⴷⴰⵏⵏ، ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵜⵣⴷⴰⵢⵜ ⵏ ⵓⵣⴷⵖⴰⵔ.
+
+### ⵎⴰ ⵉⵙⵙⵓⵔⴰⴳ ⵉⵎⵥⵥⵉⵢⵏ ⵙⴳ ⵉⵎⵙⵙⵓⵙⵏ?
+
+ⵙⴳ ⵜⵉⴼⵔⴰⵜⵉⵏ ⵉⵜⵜⵓⵙⵙⴽⴰⵔⵏ:
+
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⵙⵏⴰⵡⵜ ⵜⴰⵎⵏⴰⴷⵜ ⴷ ⵓⵙⵙⴼⴰⵢⴷ ⵏ ⵉⵙⵏⵜⴰⵢⵏ ⴷ ⵜⵙⵎⵎⴰⵍ ⵉⵙⵙⴽⴰⵔⵏ ⵉⵎⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ.
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵏⵜⴰⵢⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⴳ ⵎⴰⵕⵕⴰ ⵜⵎⴷⵉⵏⵉⵏ ⴷ ⵉⵙⵔⴰⴳⵏ ⵙ ⵓⵎⵓⵔ ⵏ ⵉⵎⵓⵔⵙⵏ ⴷ ⵉⵙⵎⵓⵔⵙⵏ ⵏⵏⵙⵏ.
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵓⵍⴰⵏ ⵏ ⵓⵙⵍⵎⴷ ⵙ ⵉⵙⵎⵉⴳⵍⵏ ⵉⵎⴰⵢⵏⵓⵜⵏ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏ ⵉⴷⴰⵔⴰⵏ.
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⴷⴰⵡⵙⴰ ⵙ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵡⴰⵏ، ⵉⵙⵎⵓⵔⵙⵏ ⴷ ⵉⵙⵎⵉⴳⵍⵏ ⵉⵙⵙⵓⵔⴰⴳⵏ.
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵉⴱⵔⴷⴰⵏ، ⴰⵏⵓⴱⵓ ⴰⵎⵏⴰⴷ، ⵜⴰⵏⴰⵔⴰ ⵏ ⵓⵎⴰⵏ ⴷ ⵉⵙⵙⵓⵔⵙⵏ ⵏ ⵓⵙⵙⵓⵔⵙ.
+- ⴰⵙⵙⴽⵔ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵜⴷⵍⵙⴰ، ⵉⵙⵔⵙⵉⵏ ⴷ ⵓⵙⵙⵓⵔⵙ ⵉ ⵉⵎⵥⵥⵉⵢⵏ.
+- ⴰⵙⵙⵏⴼⵍ ⵏ ⵓⵙⵙⵓⵔⵙ ⵏ ⵜⵙⵓⵔⴰⴼ ⵏ ⵉⴷⴰⵔⴰⵏ ⴷ ⵓⵙⵙⵉⵍⵉ ⵏ ⵓⵎⵢⴰⵣ ⴷ ⵉⵎⴷⴰⵏⵏ.
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⵙⵙⵓⵔⵜ ⴷ ⵓⵙⵙⵉⴷⵔ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵎⵙⵎⵓⵔⵙ ⵏ ⵜⴰⴷⵔⵉⵎⵜ ⵜⴰⵎⵏⴰⴷⵜ.
+- ⴰⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵎⵓⵔⵙⵏ ⵉⵎⵣⵔⴰⵢⵏ ⴷ ⵜⵙⵔⵙⵉⵏⵜ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵥⵥⵉⵢⵉⵏ ⵖⵔ ⵉⵎⵓⵔⵙⵏ ⵏ ⵜⵙⵏⴰⵡⵜ.
+
+### ⵎⴰⵏ ⴰⵎⵓⵔ ⵏ ⵉⵎⴷⴰⵏⵏ?
+
+ⵙⵙⵓⵔⴰⴳⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵎⴰⵙ ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵉⵣⴷⵉⴳⵏ ⴷ ⵉⵙⵙⵓⵔⵙⵏ ⵓⵔ ⵉⵜⵜⵓⵙⵙⵓⵔⵙ ⴽⴰ ⵖⴼ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵉⵎⴷⴰⵏⵏ.
+
+ⵓⵔ ⵉⵍⵍⵉ ⴰⴷ ⵢⴰⵙⵙ ⵓⵎⴷⴰⵏ ⵉⵔⵎⵉⵏ ⴰⴷ ⵉⵣⵣⵔⵉ ⵉⵎⵙⵙⵓⵙⵏ ⴳ ⵓⴱⵔⵔⴰⵃ، ⴷ ⴰⴷ ⵉⵙⵙⵓⵔⵙ ⵎⴰⵕⵕⴰ ⵜⴰⵎⵙⵙⴰⵙⵜ ⵖⴼ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵜⵣⴷⴰⵢⵜ.
+
+ⵙⵙⵓⵔⴰⴳⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⴰⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵏⵜⴰⵢⵏ ⵏ ⵜⵙⵙⵏⴼⵍ ⴷ ⵉⵙⵙⵓⵔⵙⵏ ⵏ ⵉⵎⴷⴰⵏⵏ، ⴰⵎ ⵓⵙⵙⴽⵔ ⵏ ⵉⵙⵎⵉⴳⵍⵏ ⵏ ⵓⵙⵙⵓⵔⵙ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵙⵎⵓⵔⵙⵏ ⵏ ⵜⴰⴷⵍⵙⴰ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵏⵏ.
+
+ⵙⵙⵓⵔⴰⴳⵏ ⴰⵡⴷ ⵓⵎⵓⵔ ⵏ ⵓⵃⴹⵓ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵜⵣⴷⴰⵢⵜ ⴷ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⴷⴰⵏⵏ.
+
+ⵙⴳ ⵜⵉⴼⵔⴰⵜⵉⵏ ⵏⵏⵉⴹⵏ، ⴰⴷ ⵙⵙⵓⵔⵙⵏ ⵉⵎⵥⵥⵉⵢⵏ ⵏ ⴽⵓⵍⵓ ⴰⵙⵔⴰⴳ ⵉⵙⵏⵜⴰⵢⵏ ⵏ ⵓⵎⵓⵔⵙ، ⵉⵎⵙⵙⵓⵙⵏ ⵏ ⵜⵣⴷⴰⵢⵜ ⴷ ⵜⵎⵙⵙⴰⵙⵜ ⵉⵙⵙⴽⴰⵔⵏ ⵉⵎⵓⵔⵙⵏ ⵏ ⵉⵣⴷⵖⴰⵔ.
+
+ⴰⵙⵏⴼⵍ ⵓⵔ ⵉⵜⵜⵓⵙⵙⴽⴰⵔ ⵙ ⵓⵙⵙⵉⵙⴼⵍ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴽⴰ، ⵎⴰⵛⴰ ⵉⵙⵜⴰⵃⵇ ⵓⵙⵙⵓⵔⵙ ⵏ ⵉⵎⵓⵔⵙⵏ ⴷ ⵓⵎⵢⴰⵣ ⵏ ⵉⵎⴷⴰⵏⵏ ⴳ ⵓⵙⵓⵎⵔ ⵏ ⵜⵉⴼⵔⴰⵜⵉⵏ.
+
+## ⴰⵡⴰⵍ ⴰⵏⴳⴳⴰⵔ: ⴽⵓ ⵜⵎⴷⵉⵏⵜ ⵜⵍⵍⴰ ⵙ ⵜⴰⵙⵓⵏⴼⵜ ⵉⵙⵜⴰⵃⵇⵏ ⴰⴷ ⵜⵜⵓⵙⵙⴰⵡⴰⵍ
+
+ⵣⵎⵔ ⴰⴷ ⵏⵎⵢⴰⵣ ⵖⴼ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵖ، ⵣⵎⵔⵏ ⴽⵔⴰ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⴰⴷ ⵙⵙⴼⴰⵢⴷⵏⵜ ⵙ ⵉⵎⵓⵔⵙⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ ⴳ ⴽⵔⴰ ⵏ ⵉⵙⵔⴰⴳⵏ، ⵎⴰⵛⴰ ⵉⵍⵍⴰ ⵢⴰⵏ ⵓⵎⵓⵔ ⵉⵎⵓⵏⵏ ⵏⵏⵖ: ⴰⵙⵙⵓⵔⵙ ⵏ ⵜⵓⴷⵔⵜ ⴳ ⵜⵎⴷⵉⵏⵉⵏ ⵉⵙⵙⵓⵔⵙⵏ ⵜⴰⵏⴰⵔⴰ، ⵉⵎⵓⵔⵙⵏ ⴷ ⵓⵙⵙⵓⵔⵙ.
+
+ⵉⵙⵙⴽⵏ ⵓⵏⵏⴰⵔ ⴰⴷ ⵎⴰⵙ ⵉⵎⵥⵥⵉⵢⵏ ⵓⵔ ⵙⵙⵓⵔⴰⴳⵏ ⴽⴰ ⵉⵎⴷⵉⵏⵉⵏ ⵉⵎⵙⵙⵓⵙⵏ، ⵎⴰⵛⴰ ⵙⵙⵓⵔⴰⴳⵏ ⴰⴷ ⵜⵜⵓⵙⵍⵉ ⵜⵙⵙⵓⵔⵙⵜ ⵏⵏⵙⵏ، ⴰⴷ ⵜⵜⵓⵃⵔⴰⵣⵏ ⵉⵎⵓⵔⵙⵏ ⵏⵏⵙⵏ، ⴷ ⴰⴷ ⵜⵜⵓⵙⵙⵎⵔⵙⵏ ⵉⵙⵎⵓⵔⵙⵏ ⵏⵏⵙⵏ، ⵓⵔ ⴰⴷ ⵜⵜⵓⵙⵙⵓⵔⵙⵏ ⵉⵎⵥⵥⵉⵢⵏ ⵖⵔ ⵓⵎⵙⵙⵓⵙⵙⵓ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵏⵏⵉⴹⵏ ⴰⴷ ⴰⵔⵣⵏ ⵖⴼ ⵉⵎⵓⵔⵙⵏ.
+
+ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵉⵍⵉ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵙⵍⵎⴷ ⴷⴷⵓ ⵏ ⵜⵎⴷⵉⵏⵜ ⵉⵍⵍⴰ ⴳⵉⵙ ⵓⵎⴷⴰⵏ، ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵜⵉⵍⵉ ⵜⴷⴰⵡⵙⴰ ⵢⴰⵜ ⵜⵙⵙⵓⵔⵜ ⵏ ⵓⵎⵣⵔⵓⵢ، ⴷ ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵉⵙⵙⵓⵔⵙ ⵓⵙⵙⵓⵔⵙ ⴳ ⵎⵏⵏⴰⵡ ⵏ ⵉⵙⵔⴰⴳⵏ ⴽⴰ.
+
+ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵉⵍⵉ ⵓⵙⵙⵓⵔⵙ ⵏ ⵜⵎⴷⵉⵏⵜ ⵢⴰⵜ ⵖⴼ ⵓⵙⵙⵓⵔⵙ ⵏ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵉⴹⵏ. ⴰⵙⵙⵓⵔⵙ ⵏ ⵍⵎⵖⵔⵉⴱ ⵓⵔ ⵉⵜⵜⵓⵙⵙⵉⵙⴼⵍ ⵙ ⵓⵙⵙⵓⵔⵙ ⵏ ⴽⵔⴰ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⴽⴰ، ⵎⴰⵛⴰ ⵙ ⵓⵙⵙⵓⵔⵙ ⵏ ⵓⵎⵓⵔⵙ ⵉ ⴽⵓⵍⵓ ⵉⵙⵔⴰⴳⵏ ⵏ ⵜⵎⵓⵔⵜ.
+
+ⵙⴳ ⵓⵎⵓⵔ ⴰⴷ، ⵏⵙⵙⵓⵔⴰⴳ ⵎⴰⵙ ⴽⵓ ⵜⵎⴷⵉⵏⵜ ⵜⵍⵍⴰ ⵙ ⵓⵎⵣⵔⵓⵢ ⵏⵏⵙ، ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏⵏⵙ ⴷ ⵉⵎⵓⵔⵙⵏ ⵏⵏⵙ، ⵉⵙⵜⴰⵃⵇⵏ ⴰⴷ ⵜⵜⵓⵙⵙⵏⴼⵍⵏ ⴷ ⴰⴷ ⵜⵜⵓⵙⵙⵎⵔⵙⵏ. ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵜⵙⵙⵓⵔⵙ ⴽⵓⵍⵓ ⵜⵎⴷⵉⵏⵉⵏ ⵙ ⵉⵙⵏⵜⴰⵢⵏ ⴰⵎⵎ ⵏⵏⵉ، ⵎⴰⵛⴰ ⴽⵓⵍⵓ ⵜⵎⴷⵉⵏⵉⵏ ⵙⵙⵓⵔⴰⴳⵏ ⵜⴰⵏⴰⵔⴰ ⴷ ⵉⵎⵓⵔⵙⵏ.
+
+**ⵓⵔ ⵏⵙⵙⵓⵔⴰⴳ ⴰⴷ ⵏⵉⵍⵉ ⴳ ⵍⵎⵖⵔⵉⴱ ⴽⵔⴰ ⵏ ⵜⵎⴷⵉⵏⵉⵏ ⵉⵜⵜⵙⵙⵓⵔⵙⵏ ⴷ ⵜⵉⵎⴷⵉⵏⵉⵏ ⵏⵏⵉⴹⵏ ⵉⵜⵜⵔⴰⵊⴰⵏ ⵜⴰⵣⵣⵉⴳⵜ ⵏⵏⵙⵏ، ⵎⴰⵛⴰ ⵏⵙⵙⵓⵔⴰⴳ ⴰⴷ ⵉⵍⵉ ⴽⵓ ⵢⴰⵏ ⵉⵎⵥⵥⵉⵢ، ⴰⵏⵉⵙⴰ ⵉⵍⵍⴰ، ⵙ ⵢⴰⵏ ⵓⵎⵓⵔ ⴰⴷ ⵉⵙⵙⵓⵔⴰⴳ ⵖⴼ ⵓⵙⴰⵜⵉ ⵉⵍⵍⴰⵏ ⴳ ⵜⵎⴷⵉⵏⵜ ⵏⵏⵙ.**
+
+---
+
+### ⵖⴼ ⵜⵏⴳⵎⵉⵜ ⴰⴷ
+
+ⵉⴳⴰ ⵓⵏⵏⴰⵔ ⴰⴷ ⵢⴰⵏ ⵙⴳ ⵜⵏⴳⵎⵉⵜ **ASGDAM – Topic Messages**، ⵜⴰⵏⴳⵎⵉⵜ ⵉⵙⵡⵉ ⵏⵏⵙ ⴰⴷ ⵜⵙⵙⵓⵔⵙ ⵉ ⵉⵎⵥⵥⵉⵢⵏ ⵢⴰⵏ ⵓⵙⵔⵓⵙ ⵉ ⵓⵙⵙⵉⵙⴼⵍ ⵏ ⵉⵏⵏⴰⵔⵏ ⵏⵏⵙⵏ، ⴰⵙⵙⵎⵓⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏⵏⵙⵏ، ⴷ ⵓⵏⵏⴰⵔ ⵖⴼ ⵉⵎⵓⵔⵙⵏ ⵉⵜⵜⵓⵙⵙⵓⵔⵙⵏ ⵉⵎⵙⵎⵓⵏⵏ ⵏⵏⵙⵏ.
+
+ⴰⵎⵙⵙⵓⵙⵙⵓ ⴰⴷ ⵉⴳⴰ ⵜⴰⵙⵎⵎⴰⵍⵜ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⴷ ⵉⵏⵏⴰⵔⵏ ⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ. ⵜⵜⵓⵙⵎⵓⵏⵏⵜ ⵜⵉⵏⴳⴰⵎⵉⵏ ⵏⵏⵙⵏ ⴷ ⵜⵜⵓⵙⵙⵓⵔⵙⵏⵜ ⴳ ⵓⵎⵙⵙⵓⵙⵙⵓ ⴰⵎⵓⵏ، ⵙ ⵓⵃⴹⵓ ⵏ ⵓⵎⵢⴰⵣ ⴳⵔ ⵜⵉⵏⴳⴰⵎⵉⵏ ⴷ ⵓⵃⴹⵓ ⵏ ⵓⵙⵙⵓⵔⵙ. ⵓⵔ ⵙⵙⵓⵔⴰⴳⵏⵜ ⵉⵏⵏⴰⵔⵏ ⴰⴷ ⴰⵙⵙⵓⵔⵙ ⴰⵎⵓⵏ ⵏ ⵉⵎⵙⴰⵡⴰⵍⵏ ⵏⵖ ⵏ ⵜⵏⴳⵎⵉⵜ.
+
+**ⵜⵉⵎⵙⵙⴰⵙⵜ ⴷ ⵓⵙⵙⵓⵔⵙ ⴰⵎⵓⵏ:**
+
+FARAH BEN ABBOU  
+Ahmed Telemsani  
+Soufiyane Bounit  
+Nouha Khlifi  
+Wissal Ben El Kbir  
+Khadija Azlani  
+Saif Eddine Aidoudi
+
+**ASGDAM – Think. Discuss. Write.**
+
+*Young voices, real impact.*
+`
+}
+
 
 ];
 
