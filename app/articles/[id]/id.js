@@ -14610,7 +14610,7 @@ Nations do not rise through the strength of their weapons alone, but through the
 الكاتب: يوسف محمد بناصر
 
 المصدر: العربي الجديد – قسم المدونات
-رابط المصدر: https://www.alaraby.co.uk/blogs/
+رابط المصدر: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
   `,
 
   contentEn: `
@@ -14645,7 +14645,7 @@ We are living in an era in which our social and psychological bonds are being re
 Author: Youssef Mohamed Benasser
 
 Source: The New Arab – Blogs
-Source link: https://www.alaraby.co.uk/blogs/
+Source link: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
 
 `,
   contentTzm: `
@@ -14665,7 +14665,7 @@ Source link: https://www.alaraby.co.uk/blogs/
 
 ⴰⵎⴰⵔⴰ: ⵢⵓⵙⵙⴼ ⵎⵓⵃⵎⴷ ⴱⵏⴰⵚⵉⵔ
 ⴰⵎⵙⵙⴰⵏ: ⴰⵍⵄⴰⵔⴰⴱⵉ ⴰⵍⵊⴷⵉⴷ – ⵉⵎⵓⵙⵙⵓⵜⵏ
-ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs/
+ⴰⵙⴰⵖ: https://www.alaraby.co.uk/blogs/الصداقة-والصديق-في-عصر-ثقافة-مواقع-التواصل
 
   `
 },
