@@ -14647,7 +14647,7 @@ Author: Youssef Mohamed Benasser
 Source: The New Arab – Blogs
 Source link: https://www.alaraby.co.uk/blogs/
 
-`
+`,
   contentTzm: `
 ⴰⵎⴷⴰⵏ ⴰⵎⴰⵔⴰ ⵉⵙⵙⴼⵔⵓ ⵙ ⵜⵎⵙⵙⵉⵏⵉⵢⵜ ⴷ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ. ⵉⵙⵙⴰⵡⵍ ⵅⴼ ⵜⴰⵎⴷⵓⴽⴽⵍⴰ ⴷ ⵓⵎⵙⵙⴰⵏ ⵏ ⵓⵏⵏⵓⵔ ⵙ ⵓⵙⵙⴰⵏ ⵏ ⵜⵉⴽⵏⵓⵍⵓⵊⵉⵜ.
 
